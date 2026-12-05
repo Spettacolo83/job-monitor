@@ -1,27 +1,6 @@
 {
   "_warnings_sent_on": "2026-11-30",
   "daily_stats": {
-    "2026-09-05": {
-      "ambiguous": 0,
-      "below_threshold": 0,
-      "eliminated": 91,
-      "high_score": 0,
-      "last_run": "2026-09-05T00:14:08.491493+00:00",
-      "medium_score": 0,
-      "notified": 0,
-      "runs": 1,
-      "sites_failed": 10,
-      "sites_ok": 5,
-      "top3": [],
-      "total_new": 91
-    },
-    "2026-09-06": {
-      "eliminated": 50,
-      "last_run": "2026-09-06T00:16:30.693686+00:00",
-      "notified": 1,
-      "processed": 51,
-      "runs": 1
-    },
     "2026-09-07": {
       "jobs_by_site": {
         "arcdev": 16,
@@ -1464,6 +1443,26 @@
         }
       ],
       "total_new": 82
+    },
+    "2026-12-05": {
+      "ambiguous": 0,
+      "below_threshold": 0,
+      "eliminated": 17,
+      "eliminated_freelance": 0,
+      "eliminated_language": 0,
+      "eliminated_non_tech": 8,
+      "eliminated_remote": 0,
+      "eliminated_senior": 8,
+      "eliminated_us_only": 1,
+      "high_score": 0,
+      "last_run": "2026-12-05T00:08:42.085931+00:00",
+      "medium_score": 0,
+      "notified": 0,
+      "runs": 1,
+      "sites_failed": 10,
+      "sites_ok": 5,
+      "top3": [],
+      "total_new": 17
     }
   },
   "jobs": {
@@ -1507,31 +1506,6 @@
       "site_id": "arcdev",
       "title": "Wireless Telecoms Designer - Remote - India Only",
       "url": "https://arc.dev/remote-jobs/details/wireless-telecoms-designer-remote-india-only-q2izeduyyy"
-    },
-    "arcdev_07432c15ce1e6cf9db12b107509cb5f9": {
-      "company": "",
-      "eliminated": false,
-      "first_seen": "2026-11-02T00:20:36.957792+00:00",
-      "normalized_url": "https://arc.dev/remote-jobs/details/experienced-applied-ai-engineer-full-stack-production-systems-pv6zp7x7w6",
-      "notified": true,
-      "notified_at": "2026-11-02T00:20:36.957792+00:00",
-      "pub_date": 1793212715,
-      "score": 84.2,
-      "scoring_summary": {
-        "bonuses": [
-          "+10 ci/cd",
-          "+15 ai_assisted"
-        ],
-        "freshness": 15,
-        "language": 100,
-        "seniority": 75,
-        "tech": 80
-      },
-      "site_id": "arcdev",
-      "site_name": "Arc.dev",
-      "status": "notified",
-      "title": "Experienced Applied AI Engineer \u2014 Full-Stack & Production Systems",
-      "url": "https://arc.dev/remote-jobs/details/experienced-applied-ai-engineer-full-stack-production-systems-pv6zp7x7w6"
     },
     "arcdev_0754e0f17cf24a88eafd581158bcd1bc": {
       "company": "",
@@ -5370,31 +5344,6 @@
       "title": "Technical Lead, Scientific Computing Platform (Python) - Part-time - Worldwide",
       "url": "https://arc.dev/remote-jobs/details/technical-lead-scientific-computing-platform-python-part-time-worldwide-pxevyg3nlk"
     },
-    "arcdev_ebbd4cd035e290b5f5733f954e2911e8": {
-      "company": "",
-      "eliminated": false,
-      "first_seen": "2026-11-02T00:20:36.957792+00:00",
-      "normalized_url": "https://arc.dev/remote-jobs/details/full-stack-voice-ai-engineer-puve234ol9",
-      "notified": true,
-      "notified_at": "2026-11-02T00:20:36.957792+00:00",
-      "pub_date": 1793101739,
-      "score": 94.2,
-      "scoring_summary": {
-        "bonuses": [
-          "+20 part-time",
-          "+15 ai_assisted"
-        ],
-        "freshness": 15,
-        "language": 100,
-        "seniority": 75,
-        "tech": 80
-      },
-      "site_id": "arcdev",
-      "site_name": "Arc.dev",
-      "status": "notified",
-      "title": "Full-Stack Voice AI Engineer",
-      "url": "https://arc.dev/remote-jobs/details/full-stack-voice-ai-engineer-puve234ol9"
-    },
     "arcdev_ebc7f2de7678077072f82d1457b3eb1f": {
       "company": "TopFoxx",
       "elim_reason": "pre_filter:seniority_in_title",
@@ -5827,31 +5776,6 @@
       "status": "eliminated_prefilter",
       "title": "Senior Python & Electron Engineer (AI Automation Desktop App) - PT - NA/LATAM/EU",
       "url": "https://arc.dev/remote-jobs/details/senior-python-electron-engineer-ai-automation-desktop-app-pt-na-latam-eu-pvelhiwtbg"
-    },
-    "arcdev_fc2f1cc71de8379284529cfb10453926": {
-      "company": "",
-      "eliminated": false,
-      "first_seen": "2026-11-02T00:20:36.957792+00:00",
-      "normalized_url": "https://arc.dev/remote-jobs/details/full-stack-developer-ww-pt-pvo41a1usz",
-      "notified": true,
-      "notified_at": "2026-11-02T00:20:36.957792+00:00",
-      "pub_date": 1793376488,
-      "score": 84.2,
-      "scoring_summary": {
-        "bonuses": [
-          "+5 healthcare",
-          "+20 part-time"
-        ],
-        "freshness": 15,
-        "language": 100,
-        "seniority": 75,
-        "tech": 80
-      },
-      "site_id": "arcdev",
-      "site_name": "Arc.dev",
-      "status": "notified",
-      "title": "Full-Stack Developer WW-PT",
-      "url": "https://arc.dev/remote-jobs/details/full-stack-developer-ww-pt-pvo41a1usz"
     },
     "arcdev_fdef0fa017764816e36f8d8dbc3793fb": {
       "company": null,
@@ -14149,6 +14073,16 @@
       "title": "Global Client Account Director, Data Centers - Remote (U.S.)",
       "url": "https://himalayas.app/companies/aecom/jobs/global-client-account-director-data-centers-remote-u-s?utm_source=api"
     },
+    "himalayas_https://himalayas.app/companies/aethercore/jobs/kickstart-your-career-remote-danish-customer-representative-in-chios": {
+      "company": "AetherCore",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: non-tech-role",
+      "location": "Greece",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "himalayas",
+      "title": "Kickstart Your Career  Remote Danish Customer Representative in Chios",
+      "url": "https://himalayas.app/companies/aethercore/jobs/kickstart-your-career-remote-danish-customer-representative-in-chios?utm_source=api"
+    },
     "himalayas_https://himalayas.app/companies/aethercore/jobs/portuguese-customer-support-agent-full-remote": {
       "company": "AetherCore",
       "pub_date": "2026-12-02T22:23:15+00:00",
@@ -14594,6 +14528,16 @@
       "site_name": "Himalayas",
       "title": "Lead Developer - AI",
       "url": "https://himalayas.app/companies/builders-firstsource/jobs/lead-developer-ai-8977118751?utm_source=api"
+    },
+    "himalayas_https://himalayas.app/companies/canary-technologies/jobs/enterprise-strategic-account-executive": {
+      "company": "Canary Technologies",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: non-tech-role",
+      "location": "United States",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "himalayas",
+      "title": "Enterprise/ Strategic Account Executive",
+      "url": "https://himalayas.app/companies/canary-technologies/jobs/enterprise-strategic-account-executive?utm_source=api"
     },
     "himalayas_https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-associate-data-engineer": {
       "company": "Capgemini Technology Services",
@@ -16231,6 +16175,16 @@
       "title": "Freelance Mechanical CFD Engineer - AI Trainer",
       "url": "https://himalayas.app/companies/mindrift/jobs/freelance-mechanical-cfd-engineer-ai-trainer-3108397268?utm_source=api"
     },
+    "himalayas_https://himalayas.app/companies/miratech/jobs/senior-programmable-voice-engineer-cx-platform-4093943630": {
+      "company": "Miratech",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: senior-in-title",
+      "location": "Ireland, United Kingdom",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "himalayas",
+      "title": "Senior Programmable Voice Engineer (CX Platform)",
+      "url": "https://himalayas.app/companies/miratech/jobs/senior-programmable-voice-engineer-cx-platform-4093943630?utm_source=api"
+    },
     "himalayas_https://himalayas.app/companies/mmdsmart-ltd/jobs/product-owner": {
       "company": "MMDSmart Ltd",
       "eliminated": true,
@@ -17263,6 +17217,26 @@
       "title": "Senior Product Manager",
       "url": "https://himalayas.app/companies/technosylva/jobs/senior-product-manager?utm_source=api"
     },
+    "himalayas_https://himalayas.app/companies/teleperformance-com/jobs/asesor-retencion-lunes-viernes-horarios-madrugada-proceso-de-seleccion-desde": {
+      "company": "teleperformance.com",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: not-a-dev-role",
+      "location": "Colombia",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "himalayas",
+      "title": "Asesor Retenci\u00f3n/Lunes Viernes / horarios madrugada / Proceso de selecci\u00f3n desde",
+      "url": "https://himalayas.app/companies/teleperformance-com/jobs/asesor-retencion-lunes-viernes-horarios-madrugada-proceso-de-seleccion-desde?utm_source=api"
+    },
+    "himalayas_https://himalayas.app/companies/teleperformance-com/jobs/linea-de-servicio-al-cliente-para-aerolinea-ingles-b2-bp-elevate-your-career": {
+      "company": "teleperformance.com",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: non-tech-role",
+      "location": "Colombia",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "himalayas",
+      "title": "Linea de servicio al cliente para Aerol\u00ednea, Ingles B2 BP - Elevate Your Career ",
+      "url": "https://himalayas.app/companies/teleperformance-com/jobs/linea-de-servicio-al-cliente-para-aerolinea-ingles-b2-bp-elevate-your-career?utm_source=api"
+    },
     "himalayas_https://himalayas.app/companies/teton/jobs/business-development-representative": {
       "company": "Teton",
       "eliminated": true,
@@ -17816,6 +17790,16 @@
       "site": "himalayas",
       "title": "GHL Appointment Setter",
       "url": "https://himalayas.app/companies/yokly-gives/jobs/ghl-appointment-setter?utm_source=api"
+    },
+    "himalayas_https://himalayas.app/companies/ypo/jobs/senior-cybersecurity-analyst": {
+      "company": "YPO",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: senior-in-title",
+      "location": "United States",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "himalayas",
+      "title": "Senior Cybersecurity Analyst",
+      "url": "https://himalayas.app/companies/ypo/jobs/senior-cybersecurity-analyst?utm_source=api"
     },
     "himalayas_https://himalayas.app/companies/zayo-group/jobs/software-engineer-ii": {
       "company": "Zayo Group",
@@ -26349,6 +26333,116 @@
       "title": "Freelance AV QC Technician",
       "url": "https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477"
     },
+    "remoteok_1138480": {
+      "company": "Saviynt",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: senior-in-title",
+      "location": "US Only",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Senior Sales Engineer - San Francisco, Bay Area",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-san-francisco-bay-area-saviynt-1138480"
+    },
+    "remoteok_1138481": {
+      "company": "Saviynt",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: senior-in-title",
+      "location": "US Only",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Senior Sales Engineer - Bay Area",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-bay-area-saviynt-1138481"
+    },
+    "remoteok_1138483": {
+      "company": "Raya",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: senior-in-title",
+      "location": "US Only",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Senior iOS Engineer, Core Engagement",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-core-engagement-raya-1138483"
+    },
+    "remoteok_1138487": {
+      "company": "Crosslake Technologies",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: not-a-dev-role",
+      "location": "UK Only",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Transformation and Change Management Consultant",
+      "url": "https://remoteOK.com/remote-jobs/remote-transformation-and-change-management-consultant-crosslake-technologies-1138487"
+    },
+    "remoteok_1138489": {
+      "company": "Coalfire",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: senior-in-title",
+      "location": "US Only",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Technical Senior Manager",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-senior-manager-coalfire-1138489"
+    },
+    "remoteok_1138495": {
+      "company": "Freenome",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: senior-in-title",
+      "location": "Worldwide",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Staff Software Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495"
+    },
+    "remoteok_1138498": {
+      "company": "Ensono",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: senior-in-title",
+      "location": "US Only",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Senior Mainframe Systems Programmer - Network",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-mainframe-systems-programmer-network-ensono-1138498"
+    },
+    "remoteok_1138500": {
+      "company": "Twilio",
+      "eliminated": true,
+      "eliminated_reason": "us-only-location",
+      "location": "US Only",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Software Development Engineer 3",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-development-engineer-3-twilio-1138500"
+    },
+    "remoteok_1138510": {
+      "company": "ClickHouse",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: non-tech-role",
+      "location": "US Only",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Marketing Manager, Startup and Ecosystem",
+      "url": "https://remoteOK.com/remote-jobs/remote-marketing-manager-startup-and-ecosystem-clickhouse-1138510"
+    },
+    "remoteok_1138511": {
+      "company": "ClickHouse",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: non-tech-role",
+      "location": "Europe",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Commercial Account Executive - France",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-france-clickhouse-1138511"
+    },
+    "remoteok_1138529": {
+      "company": "Ramp",
+      "eliminated": true,
+      "eliminated_reason": "prefilter: non-tech-role",
+      "location": "Remote",
+      "seen_at": "2026-12-05T00:08:42.085931+00:00",
+      "site_id": "remoteok",
+      "title": "Technical Consultant S 4HANA Enterprise",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529"
+    },
     "remotive_1185979": {
       "company": "IAPWE",
       "eliminated": true,
@@ -26520,85 +26614,85 @@
       "url": "https://www.welcometothejungle.com/en/companies/wttj"
     }
   },
-  "last_updated": "2026-12-04T00:18:55.484065+00:00",
+  "last_updated": "2026-12-05T00:08:42.085931+00:00",
   "site_errors": {
     "arcdev": {
       "consecutive_failures": 0,
       "last_error": "",
-      "last_success": "2026-12-04T00:18:55.484065+00:00"
+      "last_success": "2026-12-05T00:08:42.085931+00:00"
     },
     "glassdoor": {
-      "consecutive_failures": 0,
-      "last_error": "",
+      "consecutive_failures": 1,
+      "last_error": "2026-12-05: proxy fetch blocked",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     },
     "himalayas": {
       "consecutive_failures": 0,
       "last_error": "",
-      "last_success": "2026-12-04T00:18:55.484065+00:00"
+      "last_success": "2026-12-05T00:08:42.085931+00:00"
     },
     "indeed_de": {
-      "consecutive_failures": 28,
-      "last_error": "junior developer: not RSS/XML (body[:100]='<!DOCTYPE html><html lang=\"en-us\" dir=\"ltr\"><head><style>:root{--lightningcss-light:initial;--lightn')",
+      "consecutive_failures": 29,
+      "last_error": "2026-12-05: proxy fetch blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_es": {
-      "consecutive_failures": 28,
-      "last_error": "junior developer: not RSS/XML (body[:100]='<!DOCTYPE html><html lang=\"en-us\" dir=\"ltr\"><head><style>:root{--lightningcss-light:initial;--lightn')",
+      "consecutive_failures": 29,
+      "last_error": "2026-12-05: proxy fetch blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_fr": {
-      "consecutive_failures": 28,
-      "last_error": "junior developer: proxy error: status=None err=Max concurrent requests reached",
+      "consecutive_failures": 29,
+      "last_error": "2026-12-05: proxy fetch blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_it": {
-      "consecutive_failures": 28,
-      "last_error": "junior developer: not RSS/XML (body[:100]='<!DOCTYPE html><html lang=\"en-us\" dir=\"ltr\"><head><style>:root{--lightningcss-light:initial;--lightn')",
+      "consecutive_failures": 29,
+      "last_error": "2026-12-05: proxy fetch blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_uk": {
-      "consecutive_failures": 28,
-      "last_error": "junior developer: not RSS/XML (body[:100]='<!DOCTYPE html><html lang=\"en-us\" dir=\"ltr\"><head><style>:root{--lightningcss-light:initial;--lightn')",
+      "consecutive_failures": 29,
+      "last_error": "2026-12-05: proxy fetch blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "infojobs_es": {
-      "consecutive_failures": 0,
-      "last_error": "",
+      "consecutive_failures": 1,
+      "last_error": "2026-12-05: proxy fetch blocked",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     },
     "jobicy": {
-      "consecutive_failures": 15,
-      "last_error": "junior developer: not RSS/XML (body[:100]='<!DOCTYPE html><html lang=\"en-US\" class=\"UIPage_Logged useReactApp\" data-path=\"app/inc/Jobicy\" data-')",
+      "consecutive_failures": 16,
+      "last_error": "2026-12-05: not RSS/XML",
       "last_success": "2026-11-18T00:13:28.158858+00:00"
     },
     "justremote": {
       "consecutive_failures": 0,
       "last_error": "",
-      "last_success": "2026-12-04T00:18:55.484065+00:00"
+      "last_success": "2026-12-05T00:08:42.085931+00:00"
     },
     "landingjobs": {
-      "consecutive_failures": 0,
-      "last_error": "",
+      "consecutive_failures": 1,
+      "last_error": "2026-12-05: proxy fetch blocked",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     },
     "remoteok": {
       "consecutive_failures": 0,
       "last_error": "",
-      "last_success": "2026-12-04T00:18:55.484065+00:00"
+      "last_success": "2026-12-05T00:08:42.085931+00:00"
     },
     "remotive": {
       "consecutive_failures": 0,
       "last_error": "",
-      "last_success": "2026-12-04T00:18:55.484065+00:00"
+      "last_success": "2026-12-05T00:08:42.085931+00:00"
     },
     "stepstone": {
       "consecutive_failures": 0,
       "last_success": "2026-04-18T15:49:51.335223Z"
     },
     "welcometothejungle": {
-      "consecutive_failures": 0,
-      "last_error": "",
+      "consecutive_failures": 1,
+      "last_error": "2026-12-05: proxy fetch blocked",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     },
     "weworkremotely": {

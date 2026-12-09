@@ -1471,6 +1471,25 @@
       "medium_score": 0,
       "notified": 0,
       "top_jobs": []
+    },
+    "2026-12-09": {
+      "total_new": 72,
+      "eliminated": 72,
+      "eliminated_non_dev": 30,
+      "eliminated_senior": 37,
+      "eliminated_location": 5,
+      "eliminated_freelance": 0,
+      "eliminated_remote": 0,
+      "ambiguous": 0,
+      "below_threshold": 0,
+      "medium_score": 0,
+      "high_score": 0,
+      "notified": 0,
+      "runs": 1,
+      "last_run": "2026-12-09T00:08:52.142196+00:00",
+      "top3": [],
+      "sites_ok": 4,
+      "sites_failed": 11
     }
   },
   "jobs": {
@@ -21315,87 +21334,807 @@
       "site_id": "welcometothejungle",
       "title": "We're hiring",
       "url": "https://www.welcometothejungle.com/en/companies/wttj"
+    },
+    "remoteok_1138732": {
+      "id": "remoteok_1138732",
+      "title": "Technical Support Expert 2",
+      "company": "Twilio",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:support",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138730": {
+      "id": "remoteok_1138730",
+      "title": "Sales Development Representative",
+      "company": "ECP",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-ecp-1138730",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:sales",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138727": {
+      "id": "remoteok_1138727",
+      "title": "Software and Analytics Solution Specialist",
+      "company": "Experian",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:solution specialist",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138726": {
+      "id": "remoteok_1138726",
+      "title": "Senior Solution Engineer, Healthcare & Life Science",
+      "company": "Snowflake",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138725": {
+      "id": "remoteok_1138725",
+      "title": "Customer Success Manager",
+      "company": "Esendex",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:customer success",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138724": {
+      "id": "remoteok_1138724",
+      "title": "Customer Success Manager, Strategic Accounts",
+      "company": "ECP",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-strategic-accounts-ecp-1138724",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:manager,",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138717": {
+      "id": "remoteok_1138717",
+      "title": "Client Executive",
+      "company": "Clarium",
+      "url": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:client executive",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138715": {
+      "id": "remoteok_1138715",
+      "title": "Equity Research Analyst, Industrials & Materials",
+      "company": "CFRA Research",
+      "url": "https://remoteOK.com/remote-jobs/remote-equity-research-analyst-industrials-materials-cfra-research-1138715",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:research analyst",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138713": {
+      "id": "remoteok_1138713",
+      "title": "Project Manager, Curriculum Adoption",
+      "company": "CommonLit",
+      "url": "https://remoteOK.com/remote-jobs/remote-project-manager-curriculum-adoption-commonlit-1138713",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:manager,",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138711": {
+      "id": "remoteok_1138711",
+      "title": "Junior Analytics Specialist",
+      "company": "Spiralyze",
+      "url": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:analytics specialist",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138709": {
+      "id": "remoteok_1138709",
+      "title": "Junior Talent Recruiter",
+      "company": "Spiralyze",
+      "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:recruiter",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138706": {
+      "id": "remoteok_1138706",
+      "title": "Head of Product",
+      "company": "Impruvon",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:head of",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138705": {
+      "id": "remoteok_1138705",
+      "title": "Product Designer - Integrations & Flow Studios",
+      "company": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:product designer",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138704": {
+      "id": "remoteok_1138704",
+      "title": "Senior Product Manager",
+      "company": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-intermedia-1138704",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138703": {
+      "id": "remoteok_1138703",
+      "title": "Sr. Product Manager - AI Builder",
+      "company": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:sr. ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138691": {
+      "id": "remoteok_1138691",
+      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+      "company": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138690": {
+      "id": "remoteok_1138690",
+      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+      "company": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138689": {
+      "id": "remoteok_1138689",
+      "title": "Professional Services Technical Architect, EMEA",
+      "company": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:architect",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138685": {
+      "id": "remoteok_1138685",
+      "title": "Staff Integration Engineer",
+      "company": "ÅURA",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:staff ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138684": {
+      "id": "remoteok_1138684",
+      "title": "Senior Integration Engineer",
+      "company": "ÅURA",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138682": {
+      "id": "remoteok_1138682",
+      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+      "company": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:staff ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138681": {
+      "id": "remoteok_1138681",
+      "title": "Senior Security Engineer AI and Cloud",
+      "company": "SimSpace Corporation",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138679": {
+      "id": "remoteok_1138679",
+      "title": "Quality Assurance Engineer (Enterprise Solutions)",
+      "company": "CFRA Research",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:quality assurance",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138678": {
+      "id": "remoteok_1138678",
+      "title": "Sr. Product Designer",
+      "company": "Tithely",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:sr. ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138675": {
+      "id": "remoteok_1138675",
+      "title": "Staff DevOps Engineer",
+      "company": "ProphetX",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:staff ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138670": {
+      "id": "remoteok_1138670",
+      "title": "Implementation Engineer - Contract",
+      "company": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:implementation engineer",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138645": {
+      "id": "remoteok_1138645",
+      "title": "Country Manager, Brazil",
+      "company": "ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:manager,",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138644": {
+      "id": "remoteok_1138644",
+      "title": "Regional Vice President, Spanish-Speaking Latin America",
+      "company": "ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:vice president",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138643": {
+      "id": "remoteok_1138643",
+      "title": "Senior GTM Recruiter, APJ",
+      "company": "ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138642": {
+      "id": "remoteok_1138642",
+      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+      "company": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138639": {
+      "id": "remoteok_1138639",
+      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+      "company": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:staff ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138638": {
+      "id": "remoteok_1138638",
+      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+      "company": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:staff ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138637": {
+      "id": "remoteok_1138637",
+      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+      "company": "Grafana Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:staff ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138624": {
+      "id": "remoteok_1138624",
+      "title": "Technical Project Manager (Agile Delivery)",
+      "company": "Urrly",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:project manager",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138619": {
+      "id": "remoteok_1138619",
+      "title": "Senior Back-End Java Engineer (CX domain)",
+      "company": "Miratech",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138616": {
+      "id": "remoteok_1138616",
+      "title": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
+      "company": "Nagarro",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:architect",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138597": {
+      "id": "remoteok_1138597",
+      "title": "Account Executive, Expansion Brazil",
+      "company": "Snowflake",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-expansion-brazil-snowflake-1138597",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:account executive",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138592": {
+      "id": "remoteok_1138592",
+      "title": "Senior Solutions Architect",
+      "company": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138590": {
+      "id": "remoteok_1138590",
+      "title": "Strategic Account Executive, Financial Services - US West",
+      "company": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-financial-services-us-west-gitlab-1138590",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:account executive",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remotive_2086540": {
+      "id": "remotive_2086540",
+      "title": "Inside Sales Contractor",
+      "company": "Credit Wellness, LLC",
+      "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+      "site": "remotive",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:cto",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/servinform/jobs/senior-project-manager-bpo-transition": {
+      "id": "himalayas_https://himalayas.app/companies/servinform/jobs/senior-project-manager-bpo-transition",
+      "title": "Senior Project Manager - BPO Transition",
+      "company": "Servinform",
+      "url": "https://himalayas.app/companies/servinform/jobs/senior-project-manager-bpo-transition?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/doordash/jobs/support-specialist": {
+      "id": "himalayas_https://himalayas.app/companies/doordash/jobs/support-specialist",
+      "title": "Support Specialist",
+      "company": "Doordash",
+      "url": "https://himalayas.app/companies/doordash/jobs/support-specialist?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:support",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/opal-fuels/jobs/business-development-director-west": {
+      "id": "himalayas_https://himalayas.app/companies/opal-fuels/jobs/business-development-director-west",
+      "title": "Business Development Director - West",
+      "company": "OPAL Fuels",
+      "url": "https://himalayas.app/companies/opal-fuels/jobs/business-development-director-west?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:cto",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/outsystems/jobs/senior-account-executive-2540654325": {
+      "id": "himalayas_https://himalayas.app/companies/outsystems/jobs/senior-account-executive-2540654325",
+      "title": "Senior Account Executive",
+      "company": "OutSystems",
+      "url": "https://himalayas.app/companies/outsystems/jobs/senior-account-executive-2540654325?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/rtx/jobs/fp-a-principal-specialist": {
+      "id": "himalayas_https://himalayas.app/companies/rtx/jobs/fp-a-principal-specialist",
+      "title": "FP&A Principal Specialist",
+      "company": "RTX",
+      "url": "https://himalayas.app/companies/rtx/jobs/fp-a-principal-specialist?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:principal ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/mercor/jobs/data-engineer-fully-remote-upto-80-hr-6730958546": {
+      "id": "himalayas_https://himalayas.app/companies/mercor/jobs/data-engineer-fully-remote-upto-80-hr-6730958546",
+      "title": "Data Engineer - Fully Remote | Upto $80/hr",
+      "company": "Mercor",
+      "url": "https://himalayas.app/companies/mercor/jobs/data-engineer-fully-remote-upto-80-hr-6730958546?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:data engineer",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/mercor/jobs/devops-engineer-ai-model-evaluator-4622725507": {
+      "id": "himalayas_https://himalayas.app/companies/mercor/jobs/devops-engineer-ai-model-evaluator-4622725507",
+      "title": "DevOps Engineer - AI Model Evaluator",
+      "company": "Mercor",
+      "url": "https://himalayas.app/companies/mercor/jobs/devops-engineer-ai-model-evaluator-4622725507?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:devops engineer",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/eclypsium/jobs/territory-enterprise-account-executive": {
+      "id": "himalayas_https://himalayas.app/companies/eclypsium/jobs/territory-enterprise-account-executive",
+      "title": "Territory Enterprise Account Executive",
+      "company": "Eclypsium",
+      "url": "https://himalayas.app/companies/eclypsium/jobs/territory-enterprise-account-executive?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:account executive",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "arcdev_cef59cc4544bc4d8247c91fa2012f8eb": {
+      "id": "arcdev_cef59cc4544bc4d8247c91fa2012f8eb",
+      "title": "Senior Full-Stack & Desktop Engineer (C++, JavaScript), PT - WW",
+      "company": null,
+      "url": "https://arc.dev/remote-jobs/senior-full-stack-desktop-engineer-c-javascript-pt-ww",
+      "site": "arcdev",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "arcdev_06f437855f52d5c9da153f82a8659a94": {
+      "id": "arcdev_06f437855f52d5c9da153f82a8659a94",
+      "title": "Senior Full-Stack Software Engineer WW-PT",
+      "company": null,
+      "url": "https://arc.dev/remote-jobs/senior-full-stack-software-engineer-ww-pt",
+      "site": "arcdev",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "arcdev_998673e873196fd346c83500a9ca844e": {
+      "id": "arcdev_998673e873196fd346c83500a9ca844e",
+      "title": "Cybersecurity Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
+      "company": "EWOR",
+      "url": "https://arc.dev/remote-jobs/ewor-cybersecurity-co-founder-head-of-engineering-100-remote-m-f-d",
+      "site": "arcdev",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:head of",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "arcdev_aa5af3de841020b1974c49002f20101c": {
+      "id": "arcdev_aa5af3de841020b1974c49002f20101c",
+      "title": "Senior Mechanical Design Manager",
+      "company": "Worldwide Mission Critical, LLC",
+      "url": "https://arc.dev/remote-jobs/worldwide-mission-critical-llc-senior-mechanical-design-manager",
+      "site": "arcdev",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:senior ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "arcdev_805e9a034f8422d77e4c4ab44f454830": {
+      "id": "arcdev_805e9a034f8422d77e4c4ab44f454830",
+      "title": "Design Manager – Civil, Structural, Landscape & Architecture (CSLA)",
+      "company": "Worldwide Mission Critical, LLC",
+      "url": "https://arc.dev/remote-jobs/worldwide-mission-critical-llc-design-manager-civil-structural-landscape-architecture-csla",
+      "site": "arcdev",
+      "eliminated": true,
+      "eliminated_reason": "senior_title:architect",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138719": {
+      "id": "remoteok_1138719",
+      "title": "AI Incubation & Platform Specialist",
+      "company": "Snowflake",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:specialist",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138636": {
+      "id": "remoteok_1138636",
+      "title": "Mainframe Systems Programmer - IMS Physical",
+      "company": "Ensono",
+      "url": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "unknown_tech:mainframe",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138627": {
+      "id": "remoteok_1138627",
+      "title": "Technology Operations Specialist",
+      "company": "How to Manage a Small Law Firm",
+      "url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:specialist",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138623": {
+      "id": "remoteok_1138623",
+      "title": "Forward Deployed Engineer (Brisbane)",
+      "company": "Assignar",
+      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "location_specific:(brisbane)",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138622": {
+      "id": "remoteok_1138622",
+      "title": "SaaS Onboarding Coordinator, North America",
+      "company": "Machinio",
+      "url": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:coordinator",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remotive_2091045": {
+      "id": "remotive_2091045",
+      "title": "Tier III Service Desk Engineer",
+      "company": "Unio Digital",
+      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "site": "remotive",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:service desk",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/teya/jobs/graduate-credit-strategy-analyst": {
+      "id": "himalayas_https://himalayas.app/companies/teya/jobs/graduate-credit-strategy-analyst",
+      "title": "Graduate Credit & Strategy Analyst",
+      "company": "Teya",
+      "url": "https://himalayas.app/companies/teya/jobs/graduate-credit-strategy-analyst?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:analyst",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/sapfioneer/jobs/abap-developer-transactional-banking-m-f-d": {
+      "id": "himalayas_https://himalayas.app/companies/sapfioneer/jobs/abap-developer-transactional-banking-m-f-d",
+      "title": "ABAP Developer - Transactional Banking (m/f/d)",
+      "company": "SAP Fioneer",
+      "url": "https://himalayas.app/companies/sapfioneer/jobs/abap-developer-transactional-banking-m-f-d?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "unknown_tech:abap",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/grupo-digital/jobs/consultores-as-sap-sd-remoto": {
+      "id": "himalayas_https://himalayas.app/companies/grupo-digital/jobs/consultores-as-sap-sd-remoto",
+      "title": "Consultores/as SAP SD (Remoto)",
+      "company": "Grupo Digital",
+      "url": "https://himalayas.app/companies/grupo-digital/jobs/consultores-as-sap-sd-remoto?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "unknown_tech:sap ",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/vr/jobs/analista-seguranca-informacao-sr": {
+      "id": "himalayas_https://himalayas.app/companies/vr/jobs/analista-seguranca-informacao-sr",
+      "title": "Analista Segurança Informação Sr",
+      "company": "VR",
+      "url": "https://himalayas.app/companies/vr/jobs/analista-seguranca-informacao-sr?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "senior_sr",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/mercor/jobs/ai-safety-practitioner-expert-evaluator-4116427357": {
+      "id": "himalayas_https://himalayas.app/companies/mercor/jobs/ai-safety-practitioner-expert-evaluator-4116427357",
+      "title": "AI Safety Practitioner - Expert Evaluator",
+      "company": "Mercor",
+      "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-practitioner-expert-evaluator-4116427357?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:practitioner",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "himalayas_https://himalayas.app/companies/liquid-thought/jobs/relationship-manager-islamic-finance-shariah-compliant": {
+      "id": "himalayas_https://himalayas.app/companies/liquid-thought/jobs/relationship-manager-islamic-finance-shariah-compliant",
+      "title": "Relationship Manager (Islamic Finance/Shariah Compliant)",
+      "company": "Liquid Thought",
+      "url": "https://himalayas.app/companies/liquid-thought/jobs/relationship-manager-islamic-finance-shariah-compliant?utm_source=api",
+      "site": "himalayas",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:relationship manager",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "arcdev_e3135d3e61dde6c526de04621184cf36": {
+      "id": "arcdev_e3135d3e61dde6c526de04621184cf36",
+      "title": "FullStack ColdFusion Engineer (API, Javascript) - PT - WW",
+      "company": null,
+      "url": "https://arc.dev/remote-jobs/fullstack-coldfusion-engineer-api-javascript-pt-ww",
+      "site": "arcdev",
+      "eliminated": true,
+      "eliminated_reason": "unknown_tech:coldfusion",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "arcdev_38f52ee330a0f9dd83dde4969432690a": {
+      "id": "arcdev_38f52ee330a0f9dd83dde4969432690a",
+      "title": "Electrical Design Manager",
+      "company": "Worldwide Mission Critical, LLC",
+      "url": "https://arc.dev/remote-jobs/worldwide-mission-critical-llc-electrical-design-manager",
+      "site": "arcdev",
+      "eliminated": true,
+      "eliminated_reason": "non_dev:design manager",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138728": {
+      "id": "remoteok_1138728",
+      "title": "Full Stack Java Engineer",
+      "company": "Miratech",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "us_only_full_time",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138641": {
+      "id": "remoteok_1138641",
+      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+      "company": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "canada_only_full_time",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138629": {
+      "id": "remoteok_1138629",
+      "title": "QA Lead, AI Quality Engineering",
+      "company": "Urrly",
+      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "us_only_senior_lead",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "remoteok_1138618": {
+      "id": "remoteok_1138618",
+      "title": "Site Reliability Engineer (AWS & GCP)",
+      "company": "Miratech",
+      "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+      "site": "remoteok",
+      "eliminated": true,
+      "eliminated_reason": "canada_only_senior",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
+    },
+    "arcdev_5d91bb59717eb8eb91da571befe2e343": {
+      "id": "arcdev_5d91bb59717eb8eb91da571befe2e343",
+      "title": "Outbound AI Voice Agent Engineer – Audit & Build PT - WW",
+      "company": null,
+      "url": "https://arc.dev/remote-jobs/outbound-ai-voice-agent-engineer-audit-build-pt-ww",
+      "site": "arcdev",
+      "eliminated": true,
+      "eliminated_reason": "senior_level",
+      "first_seen": "2026-12-09T00:08:52.142196+00:00"
     }
   },
-  "last_updated": "2026-12-08T00:11:01.055399+00:00",
+  "last_updated": "2026-12-09T00:08:52.142196+00:00",
   "site_errors": {
     "arcdev": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-08T00:11:01.055399+00:00"
+      "last_success": "2026-12-09T00:08:52.142196+00:00"
     },
     "glassdoor": {
-      "consecutive_failures": 4,
-      "last_error": "2026-12-08: Cloudflare challenge / block",
+      "consecutive_failures": 5,
+      "last_error": "2026-12-09: proxy 403 blocked",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     },
     "himalayas": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-08T00:11:01.055399+00:00"
+      "last_success": "2026-12-09T00:08:52.142196+00:00"
     },
     "indeed_de": {
-      "consecutive_failures": 31,
-      "last_error": "2026-12-07: proxy 403 blocked (skipped based on recent failures)",
+      "consecutive_failures": 32,
+      "last_error": "2026-12-09: proxy 403 blocked (skipped based on recent failures)",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_es": {
-      "consecutive_failures": 31,
-      "last_error": "2026-12-07: proxy 403 blocked (skipped based on recent failures)",
+      "consecutive_failures": 32,
+      "last_error": "2026-12-09: proxy 403 blocked (skipped based on recent failures)",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_fr": {
-      "consecutive_failures": 31,
-      "last_error": "2026-12-07: proxy 403 blocked (skipped based on recent failures)",
+      "consecutive_failures": 32,
+      "last_error": "2026-12-09: proxy 403 blocked (skipped based on recent failures)",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_it": {
-      "consecutive_failures": 31,
-      "last_error": "2026-12-07: proxy 403 blocked (skipped based on recent failures)",
+      "consecutive_failures": 32,
+      "last_error": "2026-12-09: proxy 403 blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_uk": {
-      "consecutive_failures": 31,
-      "last_error": "2026-12-07: proxy 403 blocked",
+      "consecutive_failures": 32,
+      "last_error": "2026-12-09: proxy 403 blocked (skipped based on recent failures)",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "infojobs_es": {
-      "consecutive_failures": 1,
-      "last_error": "2026-12-08: SPA empty HTML shell (no SSR)",
+      "consecutive_failures": 2,
+      "last_error": "2026-12-09: Distil/captcha page via proxy",
       "last_success": "2026-12-07T00:17:09.023339+00:00"
     },
     "jobicy": {
-      "consecutive_failures": 0,
-      "last_error": null,
+      "consecutive_failures": 1,
+      "last_error": "2026-12-09: Blocked: returned Netflix-like captcha page instead of RSS",
       "last_success": "2026-12-08T00:11:01.055399+00:00"
     },
     "justremote": {
-      "consecutive_failures": 2,
-      "last_error": "2026-12-08: SPA returns empty HTML shell (no SSR)",
+      "consecutive_failures": 3,
+      "last_error": "2026-12-09: SPA returns empty HTML shell (no SSR)",
       "last_success": "2026-12-06T00:17:30.859224+00:00"
     },
     "landingjobs": {
-      "consecutive_failures": 4,
-      "last_error": "2026-12-08: 0 results / no job URLs in HTML",
+      "consecutive_failures": 5,
+      "last_error": "2026-12-09: SSR returns no job listings (empty results)",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     },
     "remoteok": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-08T00:11:01.055399+00:00"
+      "last_success": "2026-12-09T00:08:52.142196+00:00"
     },
     "remotive": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-08T00:11:01.055399+00:00"
+      "last_success": "2026-12-09T00:08:52.142196+00:00"
     },
     "stepstone": {
       "consecutive_failures": 0,
       "last_success": "2026-04-18T15:49:51.335223Z"
     },
     "welcometothejungle": {
-      "consecutive_failures": 4,
-      "last_error": "2026-12-08: SPA / Cloudflare block",
+      "consecutive_failures": 5,
+      "last_error": "2026-12-09: SPA requires JS execution; proxy returns empty shell",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     },
     "weworkremotely": {

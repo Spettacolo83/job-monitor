@@ -1,28 +1,6 @@
 {
   "_warnings_sent_on": "2026-12-13",
   "daily_stats": {
-    "2026-09-21": {
-      "ambiguous": 1,
-      "eliminated": 126,
-      "high_score": 1,
-      "mid_score": 0,
-      "notified": 1
-    },
-    "2026-09-22": {
-      "ambiguous": 0,
-      "below_threshold": 0,
-      "eliminated": 34,
-      "high_score": 0,
-      "last_run": "2026-09-22T00:26:51.187019+00:00",
-      "medium_score": 0,
-      "notes": "InfoJobs listings retrieved but detail pages blocked by anti-bot; Himalayas details blocked by Cloudflare; Arc.dev returns only category listings; all Indeed variants + WTJ + Glassdoor blocked.",
-      "notified": 0,
-      "runs": 1,
-      "sites_failed": 11,
-      "sites_ok": 4,
-      "top3": [],
-      "total_new": 34
-    },
     "2026-09-23": {
       "ambiguous": 0,
       "below_threshold": 0,
@@ -1584,6 +1562,38 @@
       ],
       "top_jobs": [],
       "total_new": 27
+    },
+    "2026-12-22": {
+      "ambiguous": 0,
+      "below_threshold": 0,
+      "eliminated": 49,
+      "high_score": 0,
+      "last_run": "2026-12-22T00:13:32.290610+00:00",
+      "medium_score": 0,
+      "notes": "Direct ok: RemoteOK/Remotive/Himalayas/Arc.dev/JustRemote/LandingJobs/InfoJobs ES search/Jobicy(via ?feed=job_feed). Proxy failed: WTJ 202 challenge, Indeed/Glassdoor 403. No qualifying new jobs (all seniority/non-dev/location mismatches).",
+      "notified": 0,
+      "runs": 1,
+      "sites_failed": [
+        "welcometothejungle",
+        "indeed_uk",
+        "indeed_it",
+        "indeed_de",
+        "indeed_es",
+        "indeed_fr",
+        "glassdoor"
+      ],
+      "sites_ok": [
+        "remoteok",
+        "remotive",
+        "himalayas",
+        "arcdev",
+        "justremote",
+        "jobicy",
+        "landingjobs",
+        "infojobs_es"
+      ],
+      "top_jobs": [],
+      "total_new": 49
     }
   },
   "jobs": {
@@ -1628,17 +1638,6 @@
       "title": "Senior Audio ML Engineer FT-WW",
       "url": "https://arc.dev/remote-jobs/senior-audio-ml-engineer-ft-ww"
     },
-    "arcdev_10cce3a72ec7de58d3ba730ef0d83916": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Manager",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_10cce3a72ec7de58d3ba730ef0d83916",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Brand Marketing Manager- Laser (EMEA) -12 Month Fixed Term Contract",
-      "url": "https://arc.dev/remote-jobs/bausch-health-companies-inc-brand-marketing-manager-laser-emea-12-month-fixed-term-contract"
-    },
     "arcdev_125f2600b4b8f7dcc555d7efeffc4061": {
       "company": "Unknown",
       "eliminated": true,
@@ -1647,17 +1646,6 @@
       "site_id": "arcdev",
       "title": "Senior GCP & HIPAA Security Engineer",
       "url": "https://arc.dev/remote-jobs/senior-gcp-hipaa-security-engineer"
-    },
-    "arcdev_1770801602d19120fdf3e900d57273f1": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Director",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_1770801602d19120fdf3e900d57273f1",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Executive Marketing Director - Alzheimers Disease",
-      "url": "https://arc.dev/remote-jobs/genentech-executive-marketing-director-alzheimers-disease"
     },
     "arcdev_189ddfa144b92ba27d15bb7eba18dcec": {
       "company": "EWOR",
@@ -1733,17 +1721,6 @@
       "site_name": "Arc.dev",
       "title": "Account Manager (SEO/GEO) - Full-time Permanent - India",
       "url": "https://arc.dev/remote-jobs/details/account-manager-seo-geo-full-time-permanent-india-q5y6wrosz0"
-    },
-    "arcdev_275e329ab07441757bd3d89183b9f57a": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: arc.dev experienceLevel=senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_275e329ab07441757bd3d89183b9f57a",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Shopify Developer / Shopify Store Manager - Remote - Americas",
-      "url": "https://arc.dev/remote-jobs/shopify-developer-shopify-store-manager-remote-americas"
     },
     "arcdev_2915e2a7a32b8fd1dabcfa089e029d1f": {
       "company": "",
@@ -1841,28 +1818,6 @@
       "title": "Senior Software Engineer, Fixed-Scope Stabilization Project (Document Processing) - Remote - LATAM",
       "url": "https://arc.dev/remote-jobs/details/senior-software-engineer-fixed-scope-stabilization-project-document-processing-remote-latam-q6zdvyg9p9"
     },
-    "arcdev_3f667bdcf5a8caa66a88c84f6c6a0137": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Manager",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_3f667bdcf5a8caa66a88c84f6c6a0137",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Marketing AI Project Manager",
-      "url": "https://arc.dev/remote-jobs/bounteous-marketing-ai-project-manager"
-    },
-    "arcdev_41697b74aea46c5655a337d241e58d2b": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Cluster Manager",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_41697b74aea46c5655a337d241e58d2b",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Cluster Manager - Design Thinking Unit",
-      "url": "https://arc.dev/remote-jobs/bajaj-finserv-cluster-manager-design-thinking-unit"
-    },
     "arcdev_4a078584ee6f19d386a84d7e5acd1465": {
       "company": "",
       "elim_reasons": [
@@ -1922,39 +1877,6 @@
       "status": "eliminated",
       "title": "Usability Testing",
       "url": "https://arc.dev/remote-jobs/usability-testing"
-    },
-    "arcdev_5236ebdbc3fff1c60e320a91bc34d6d9": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Head of",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_5236ebdbc3fff1c60e320a91bc34d6d9",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Head of CRM & Marketing Operations",
-      "url": "https://arc.dev/remote-jobs/ace-alliance-head-of-crm-marketing-operations"
-    },
-    "arcdev_5927f1b832ba01110098afe84a24b4aa": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Manager",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_5927f1b832ba01110098afe84a24b4aa",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Digital Marketing Manager, EMEA",
-      "url": "https://arc.dev/remote-jobs/omnissa-digital-marketing-manager-emea"
-    },
-    "arcdev_594cf8505d4b6333125b8dafa86639d2": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: arc.dev experienceLevel=senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_594cf8505d4b6333125b8dafa86639d2",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Full-Stack Developer",
-      "url": "https://arc.dev/remote-jobs/full-stack-developer"
     },
     "arcdev_59fbb98a4c3fe872cff0d9fbf95ad797": {
       "company": "",
@@ -2026,28 +1948,6 @@
       "title": "Growth Marketing & Creative Content Lead - Fulltime - US/Canada",
       "url": "https://arc.dev/remote-jobs/growth-marketing-creative-content-lead-fulltime-us-canada"
     },
-    "arcdev_6ab122a6c250d8c173431060b1713d18": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: arc.dev experienceLevel=senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_6ab122a6c250d8c173431060b1713d18",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Freelance Developer (shopify, Mobile) WW-PT",
-      "url": "https://arc.dev/remote-jobs/freelance-developer-shopify-mobile-ww-pt"
-    },
-    "arcdev_7293d3bc45aeee11e1d363e52246bae0": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: arc.dev experienceLevel=senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_7293d3bc45aeee11e1d363e52246bae0",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Fullstack developer for launch & ongoing support (Python, react, azure) - PT - LATAM/NA",
-      "url": "https://arc.dev/remote-jobs/fullstack-developer-for-launch-ongoing-support-python-react-azure-pt-latam-na"
-    },
     "arcdev_74b6781beaec67966414b4072b50ac36": {
       "company": "",
       "elim_reasons": [
@@ -2072,6 +1972,15 @@
       "title": "Senior Technical Content Writer \u2013 Developer & AI Audience (Domains / API) - PT - Americas",
       "url": "https://arc.dev/remote-jobs/senior-technical-content-writer-developer-ai-audience-domains-api-pt-americas"
     },
+    "arcdev_788e9d48bb0db327bdd4a272a1d5893b": {
+      "company": "Unknown",
+      "elim_reason": "seniority (title=senior, srs=['senior'])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "arcdev",
+      "title": "Senior AI Engineer (LLM Memory & Fine-Tuning) - FT - APAC",
+      "url": "https://arc.dev/remote-jobs/senior-ai-engineer-llm-memory-fine-tuning-ft-apac"
+    },
     "arcdev_793235dceaefb9f8edaa13008461934f": {
       "company": "",
       "eliminated": true,
@@ -2082,17 +1991,6 @@
       "site_id": "arcdev",
       "title": "Senior Software Engineer, Fixed-Scope Stabilization Project (Document Processing) - Remote - LATAM",
       "url": "https://arc.dev/remote-jobs/senior-software-engineer-fixed-scope-stabilization-project-document-processing-remote-latam"
-    },
-    "arcdev_7e2057160bed5bc38c0fe65f5219c6d2": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Head of",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_7e2057160bed5bc38c0fe65f5219c6d2",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Head of Growth Marketing, Stealth Educational Startup (Remote) - $225,000/year USD",
-      "url": "https://arc.dev/remote-jobs/alpha-school-head-of-growth-marketing-stealth-educational-startup-remote-225-000-year-usd"
     },
     "arcdev_805e9a034f8422d77e4c4ab44f454830": {
       "company": "Worldwide Mission Critical, LLC",
@@ -2113,28 +2011,6 @@
       "title": "Machine Learning Specialist",
       "url": "https://arc.dev/remote-jobs/machine-learning-specialist"
     },
-    "arcdev_8539692ab113f3d5a2c9032160451c42": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Head of",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_8539692ab113f3d5a2c9032160451c42",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Head of Attendee Marketing \u2013 Pharma Portfolio",
-      "url": "https://arc.dev/remote-jobs/informa-markets-head-of-attendee-marketing-pharma-portfolio"
-    },
-    "arcdev_8a0adb25c388e24d1ce670adcdbd2fbf": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: no dev keywords in title",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_8a0adb25c388e24d1ce670adcdbd2fbf",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Data Anonymization Specialist",
-      "url": "https://arc.dev/remote-jobs/data-anonymization-specialist"
-    },
     "arcdev_8d96b6d09ec06773a3d775648643b984": {
       "company": "",
       "eliminated": true,
@@ -2149,18 +2025,6 @@
       "title": "DevOps Engineer (AWS) - Part-time - Overlap with PST",
       "url": "https://arc.dev/remote-jobs/details/devops-engineer-aws-part-time-overlap-with-pst-q79ehh3xew"
     },
-    "arcdev_8dbdb1beb7c0baacd96924eb73d63ba6": {
-      "company": "",
-      "eliminated": true,
-      "elimination_reason": "seniority_by_title",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "arcdev_8dbdb1beb7c0baacd96924eb73d63ba6",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "arcdev",
-      "title": "Lead I - Software Engineer (Sabre QIK)",
-      "url": "https://arc.dev/remote-jobs/j/ust-lead-i-software-engineer-sabre-qik-pzh72erjxx"
-    },
     "arcdev_8e07978acb1150bfd27084ca8bc7ab63": {
       "company": "",
       "eliminated": true,
@@ -2173,18 +2037,6 @@
       "status": "eliminated",
       "title": "Functional Programming",
       "url": "https://arc.dev/remote-jobs/functional-programming"
-    },
-    "arcdev_8ee5b9a93d355686560de2a55cef029b": {
-      "company": "",
-      "eliminated": true,
-      "elimination_reason": "seniority:senior",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "arcdev_8ee5b9a93d355686560de2a55cef029b",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "arcdev",
-      "title": "Cluster Manager - Design Thinking Unit",
-      "url": "https://arc.dev/remote-jobs/j/bajaj-finserv-cluster-manager-design-thinking-unit-pzh793ots3"
     },
     "arcdev_8fa79ce7f0f35bcba66f24ed39b3e63c": {
       "company": "",
@@ -2207,17 +2059,6 @@
       "site_id": "arcdev",
       "title": "Senior Full-Stack Developer (Next.js/TypeScript) - Vehicle Logistics SaaS - FT - Worldwide",
       "url": "https://arc.dev/remote-jobs/senior-full-stack-developer-next-js-typescript-vehicle-logistics-saas-ft-worldwide"
-    },
-    "arcdev_923b4754f49fe48dfd874838ac44490d": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: arc.dev experienceLevel=senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_923b4754f49fe48dfd874838ac44490d",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Senior Full-Stack .NET/Vue Developer (Contract-to-Hire)",
-      "url": "https://arc.dev/remote-jobs/senior-full-stack-net-vue-developer-contract-to-hire"
     },
     "arcdev_9261f51d0ec6b5048fb11a6ab442ac46": {
       "company": "Unknown",
@@ -2249,28 +2090,6 @@
       "title": "Cybersecurity Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
       "url": "https://arc.dev/remote-jobs/ewor-cybersecurity-co-founder-head-of-engineering-100-remote-m-f-d"
     },
-    "arcdev_9a71bad25e279e19413260dad5b0376f": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Head of",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_9a71bad25e279e19413260dad5b0376f",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Head of CRM & Marketing Operations",
-      "url": "https://arc.dev/remote-jobs/revpanda-group-head-of-crm-marketing-operations"
-    },
-    "arcdev_9be0e64734c5e898ab6a948a42a542d0": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: arc.dev experienceLevel=senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_9be0e64734c5e898ab6a948a42a542d0",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Fractional CTO - Part-time - Americas",
-      "url": "https://arc.dev/remote-jobs/fractional-cto-part-time-americas"
-    },
     "arcdev_9e18cbd585715fa3b73ad31c7d802271": {
       "company": "Unknown",
       "eliminated": true,
@@ -2279,17 +2098,6 @@
       "site_id": "arcdev",
       "title": "AI Engineering Lead (Full-Stack) - Fulltime - LATAM/NA",
       "url": "https://arc.dev/remote-jobs/ai-engineering-lead-full-stack-fulltime-latam-na"
-    },
-    "arcdev_9e578a519c820dc34320bc692a91a558": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: arc.dev experienceLevel=senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_9e578a519c820dc34320bc692a91a558",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "AI Creative Production Designer (Static & Short-Form Ad Creative, B2B) - PT - Overlap PST",
-      "url": "https://arc.dev/remote-jobs/ai-creative-production-designer-static-short-form-ad-creative-b2b-pt-overlap-pst"
     },
     "arcdev_a3ccbf3fc79194fe3306631f316396ee": {
       "company": "",
@@ -2303,17 +2111,6 @@
       "status": "eliminated",
       "title": "Strategy Backtesting",
       "url": "https://arc.dev/remote-jobs/strategy-backtesting"
-    },
-    "arcdev_a57f9fc37892309941e30ddd53379c29": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: arc.dev experienceLevel=senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_a57f9fc37892309941e30ddd53379c29",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Experienced UX/UI Designer - PT - NA/EU",
-      "url": "https://arc.dev/remote-jobs/experienced-ux-ui-designer-pt-na-eu"
     },
     "arcdev_a6a53c32b265073f10a56ca1d53c6386": {
       "company": "Unknown",
@@ -2333,17 +2130,6 @@
       "site": "arcdev",
       "title": "Senior Mechanical Design Manager",
       "url": "https://arc.dev/remote-jobs/worldwide-mission-critical-llc-senior-mechanical-design-manager"
-    },
-    "arcdev_ac5a4c8bc44c4a154338d4b6d28e00b9": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Director",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_ac5a4c8bc44c4a154338d4b6d28e00b9",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Director, Integrated Marketing (USA)",
-      "url": "https://arc.dev/remote-jobs/talenthop-director-integrated-marketing-usa"
     },
     "arcdev_actindo-senior-b2b-saas-marketing-manager": {
       "company": "Actindo",
@@ -2394,27 +2180,14 @@
       "title": "Affirm Staff Software Engineer Backend Identity Decisioning",
       "url": "https://arc.dev/remote-jobs/j/affirm-staff-software-engineer-backend-identity-decisioning-pz6vpgdoc1"
     },
-    "arcdev_b50d1bfabd3d88152ec065707350d8a2": {
-      "company": "arc.dev",
+    "arcdev_b0e5de698d43419a702874e3be5f9f9e": {
+      "company": "Unknown",
+      "elim_reason": "seniority (title=arc, srs=['senior'])",
       "eliminated": true,
-      "elimination_reason": "pre-filter: non-dev title: Marketing",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_b50d1bfabd3d88152ec065707350d8a2",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
       "site_id": "arcdev",
-      "title": "Marketing Executive, Breadmaking",
-      "url": "https://arc.dev/remote-jobs/lesaffre-marketing-executive-breadmaking"
-    },
-    "arcdev_b71d22d9fb7b56d4698b2cde5bc1553b": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Director",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_b71d22d9fb7b56d4698b2cde5bc1553b",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Director, Transition Marketing",
-      "url": "https://arc.dev/remote-jobs/mdvip-director-transition-marketing"
+      "title": "Full-Stack Web Developer - PT - NA/LATAM",
+      "url": "https://arc.dev/remote-jobs/full-stack-web-developer-pt-na-latam"
     },
     "arcdev_backend-data-engineer-firebase-gcp-hipaa-part-time-us-based": {
       "company": "",
@@ -2451,17 +2224,6 @@
       "site_id": "arcdev",
       "title": "Senior Backend Engineer (Laravel, PHP) - Full Time - Overlap with PST",
       "url": "https://arc.dev/remote-jobs/senior-backend-engineer-laravel-php-full-time-overlap-with-pst"
-    },
-    "arcdev_be923cd297bf8169f34f8f0c6d958fbe": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Director",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_be923cd297bf8169f34f8f0c6d958fbe",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Marketing Director",
-      "url": "https://arc.dev/remote-jobs/talenthop-marketing-director"
     },
     "arcdev_biospace-integrated-campaign-manager-life-sciences-marketing": {
       "company": "BioSpace",
@@ -2560,40 +2322,6 @@
       "title": "Cvs Health Senior Software Development Engineer Full Stack Net Go React",
       "url": "https://arc.dev/remote-jobs/j/cvs-health-senior-software-development-engineer-full-stack-net-go-react-pyvshaeblm"
     },
-    "arcdev_d00fe2c3da08ec39e053c59c615868c0": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Manager",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_d00fe2c3da08ec39e053c59c615868c0",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Influencer Marketing Manager, Games - Brazilian Market (m/f/x)",
-      "url": "https://arc.dev/remote-jobs/joined-media-group-influencer-marketing-manager-games-brazilian-market-m-f-x"
-    },
-    "arcdev_d1514c36985b9a0db74f501c7056fb74": {
-      "company": "",
-      "eliminated": true,
-      "elimination_reason": "seniority_by_title",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "arcdev_d1514c36985b9a0db74f501c7056fb74",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "arcdev",
-      "title": "Sr Human Factors Design Eng",
-      "url": "https://arc.dev/remote-jobs/j/planet-pharma-sr-human-factors-design-eng-pzh793ongi"
-    },
-    "arcdev_d2fb3ea4bf7d5bf8584675f024be585e": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Vice President",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_d2fb3ea4bf7d5bf8584675f024be585e",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Vice President, Marketing",
-      "url": "https://arc.dev/remote-jobs/neurogene-inc-vice-president-marketing"
-    },
     "arcdev_d7204546fada339b286c9279165a2ea1": {
       "company": "",
       "eliminated": true,
@@ -2643,6 +2371,15 @@
       "title": "Senior Full-Stack Engineer (AI/RAG, Python, React Native) - Fulltime - NA/LATAM/EU",
       "url": "https://arc.dev/remote-jobs/details/senior-full-stack-engineer-ai-rag-python-react-native-fulltime-na-latam-eu-q75ham74u2"
     },
+    "arcdev_dfc13322a7a65c8e483e9f7af68b0e7e": {
+      "company": "Unknown",
+      "elim_reason": "freelance_only (jobType=permanent)",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "arcdev",
+      "title": "Software Engineer",
+      "url": "https://arc.dev/remote-jobs/software-engineer"
+    },
     "arcdev_e3135d3e61dde6c526de04621184cf36": {
       "company": null,
       "eliminated": true,
@@ -2688,28 +2425,14 @@
       "title": "creative force produktspezialist in german speaking",
       "url": "https://arc.dev/remote-jobs/j/creative-force-produktspezialist-in-german-speaking-q3jns0ukgo"
     },
-    "arcdev_e70a49e8325f72f6215a434fb543a502": {
-      "company": "",
+    "arcdev_e69b6b85ddda7fc32c5bad69a3d4b8ab": {
+      "company": "Unknown",
+      "elim_reason": "seniority (title=senior, srs=['senior'])",
       "eliminated": true,
-      "elimination_reason": "seniority_by_title",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "arcdev_e70a49e8325f72f6215a434fb543a502",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
       "site_id": "arcdev",
-      "title": "Senior Software Engineer (m/w/d) f\u00fcr Individualsoftware",
-      "url": "https://arc.dev/remote-jobs/j/avenit-ag-senior-software-engineer-m-w-d-fur-individualsoftware-pzh72erdmc"
-    },
-    "arcdev_e75b76715eb91af5f0e46c3b288ca5f6": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_e75b76715eb91af5f0e46c3b288ca5f6",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Senior Social Media Manager - 1555  - Cape Town, South Africa",
-      "url": "https://arc.dev/remote-jobs/bionic-talent-senior-social-media-manager-1555-cape-town-south-africa"
+      "title": "Senior Full-Stack Developer / Technical Lead + Claude Code (FT-North America/LATAM)",
+      "url": "https://arc.dev/remote-jobs/senior-full-stack-developer-technical-lead-claude-code-ft-north-america-latam"
     },
     "arcdev_e981de9cf98d277e332d8163af937373": {
       "company": "",
@@ -2770,17 +2493,6 @@
       "site_id": "arcdev",
       "title": "Sales / Relationship Manager - Full TIme - LATAM/NA",
       "url": "https://arc.dev/remote-jobs/sales-relationship-manager-full-time-latam-na"
-    },
-    "arcdev_f88b74f075d902f978996753115febc2": {
-      "company": "arc.dev",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: arc.dev experienceLevel=senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "arcdev_f88b74f075d902f978996753115febc2",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "arcdev",
-      "title": "Senior React Native Developer (React Native, Typescript) FT-WW",
-      "url": "https://arc.dev/remote-jobs/senior-react-native-developer-react-native-typescript-ft-ww"
     },
     "arcdev_fbf1c75b6419e871c87afc19d1828b8e": {
       "company": "",
@@ -3777,18 +3489,6 @@
       "title": "AI Evaluator -  Flexible Hours",
       "url": "https://himalayas.app/companies/innodata/jobs/ai-evaluator-flexible-hours?utm_source=api"
     },
-    "himalayas_0a035467a3735f0429abd58ecaaeeb63": {
-      "company": "GrowthLoop",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_0a035467a3735f0429abd58ecaaeeb63",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Partner Marketing Manager",
-      "url": "https://himalayas.app/companies/growthloop/jobs/partner-marketing-manager?utm_source=api"
-    },
     "himalayas_0b956f224abd4535a141f21159a328b4": {
       "company": "Astrica",
       "elim_reasons": [
@@ -3867,18 +3567,6 @@
       "title": "Trabaja desde casa/ Portabilidad / Comisiones Ilimitadas / con o sin Experiencia",
       "url": "https://himalayas.app/companies/atento/jobs/trabaja-desde-casa-portabilidad-comisiones-ilimitadas-con-o-sin-experiencia?utm_source=api"
     },
-    "himalayas_1481b2e51ca91ddf51e1c4fb9e81df04": {
-      "company": "DCX PH",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_1481b2e51ca91ddf51e1c4fb9e81df04",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Home-Based Buyer",
-      "url": "https://himalayas.app/companies/dcx-ph/jobs/home-based-buyer?utm_source=api"
-    },
     "himalayas_14bb13a53ff5ebbed82feed5d6e0349a": {
       "company": "Partner Service SAC",
       "eliminated": true,
@@ -3892,17 +3580,14 @@
       "title": "Trabajo Remoto/ Asesores Upg Fija/ Trabaja en casa/ 6 Horas/ 8 Horas/ Ingreso ra",
       "url": "https://himalayas.app/companies/partner-service-sac/jobs/trabajo-remoto-asesores-upg-fija-trabaja-en-casa-6-horas-8-horas-ingreso-ra?utm_source=api"
     },
-    "himalayas_18aa7bc95182fb134dfdbe06760b3fba": {
-      "company": "Serendipity Recruiting",
+    "himalayas_18dd4f244307f82e8088292eadd014ad": {
+      "company": "GitLab",
+      "elim_reason": "non-dev role (title contains 'account executive')",
       "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_18aa7bc95182fb134dfdbe06760b3fba",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
       "site_id": "himalayas",
-      "title": "1099 Recruiting Sourcing Specialist | Remote",
-      "url": "https://himalayas.app/companies/serendipity-recruiting/jobs/1099-recruiting-sourcing-specialist-remote?utm_source=api"
+      "title": "Commercial Account Executive, Benelux",
+      "url": "https://himalayas.app/companies/gitlab-com/jobs/commercial-account-executive-benelux?utm_source=api"
     },
     "himalayas_1b04674109759fe8a57b8f6a3be83ee3": {
       "company": "",
@@ -3914,18 +3599,6 @@
       "status": "eliminated",
       "title": "Senior Java Developer",
       "url": "https://himalayas.app/companies/microsourcing/jobs/senior-java-developer?utm_source=api"
-    },
-    "himalayas_1c52bb88af2e362ccaa48dbda553d1bc": {
-      "company": "Natera",
-      "eliminated": true,
-      "elimination_reason": "seniority_by_title",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_1c52bb88af2e362ccaa48dbda553d1bc",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Senior Clinical Trials Systems Manager",
-      "url": "https://himalayas.app/companies/natera/jobs/senior-clinical-trials-systems-manager?utm_source=api"
     },
     "himalayas_1c65c29ebf94": {
       "company": "ThriveCart",
@@ -3951,18 +3624,6 @@
       "title": "Data Engineer Trainee",
       "url": "https://himalayas.app/companies/miratech/jobs/data-engineer-trainee-7737400462?utm_source=api"
     },
-    "himalayas_1eb493db6bac88c11efb825956875482": {
-      "company": "Trinity Health",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_1eb493db6bac88c11efb825956875482",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Health Informatics Specialist III -Pharmacy- Fully Remote Opportunity",
-      "url": "https://himalayas.app/companies/trinity-health/jobs/health-informatics-specialist-iii-pharmacy-fully-remote-opportunity?utm_source=api"
-    },
     "himalayas_29002af35148": {
       "company": "Prointegrate",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -3975,30 +3636,6 @@
       "status": "eliminated",
       "title": "Astrophysics Experts - Remote",
       "url": "https://himalayas.app/companies/prointegrate/jobs"
-    },
-    "himalayas_2a30fdaf3b4446c46806d10e12ad5cf0": {
-      "company": "The Church of Jesus Christ of Latter-day Saints",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_2a30fdaf3b4446c46806d10e12ad5cf0",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Mission Finding Support | Part-Time",
-      "url": "https://himalayas.app/companies/the-church-of-jesus-christ-of-latter-day-saints/jobs/mission-finding-support-part-time?utm_source=api"
-    },
-    "himalayas_2c84d48ef92bd54357ef8fce416f0932": {
-      "company": "Dedalus",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_2c84d48ef92bd54357ef8fce416f0932",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Service Delivery Manager:in\u00a0(m/w/d)",
-      "url": "https://himalayas.app/companies/dedalus-com/jobs/service-delivery-manager-in-m-w-d?utm_source=api"
     },
     "himalayas_2e11147a6869c17ed3782c0d2112ccf9": {
       "company": "CommIT",
@@ -4063,30 +3700,6 @@
       "title": "Analytics Engineer",
       "url": "https://himalayas.app/companies/jane-technologies/jobs/analytics-engineer?utm_source=api"
     },
-    "himalayas_42f4f0c06fa9d2536da2652e2e6dfe91": {
-      "company": "mercor",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_42f4f0c06fa9d2536da2652e2e6dfe91",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "AI Research Expert - Fully Remote | Upto $145/hr",
-      "url": "https://himalayas.app/companies/mercor/jobs/ai-research-expert-fully-remote-upto-145-hr-1323035811?utm_source=api"
-    },
-    "himalayas_478db368f3db507ecdbb66366656dc8c": {
-      "company": "RWS Group",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_478db368f3db507ecdbb66366656dc8c",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Search Engine Evaluator - Chinese Simplified (USA)",
-      "url": "https://himalayas.app/companies/rws-group/jobs/search-engine-evaluator-chinese-simplified-usa?utm_source=api"
-    },
     "himalayas_4c9a12a738fd": {
       "company": "Prointegrate",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -4111,6 +3724,15 @@
       "title": "Entry Level Tech Support 100% WORK FROM HOME + Benefits",
       "url": "https://himalayas.app/companies/onesupport/jobs/entry-level-tech-support-100-work-from-home-benefits?utm_source=api"
     },
+    "himalayas_52c37f40a6ed6afea40cb33f9ce46d5a": {
+      "company": "Twilio",
+      "elim_reason": "seniority (title=principal, srs=['senior'])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "himalayas",
+      "title": "Principal Manager, Procurement Enablement & Contingent Workforce",
+      "url": "https://himalayas.app/companies/twilio/jobs/principal-manager-procurement-enablement-contingent-workforce?utm_source=api"
+    },
     "himalayas_5310a310aba9": {
       "company": "Precision Medicine Group",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -4123,6 +3745,15 @@
       "status": "eliminated",
       "title": "Senior Clinical Data Manager (Mexico)",
       "url": "https://himalayas.app/companies/precision-medicine-group/jobs"
+    },
+    "himalayas_54493239d914d7ef3bd5402bf627b686": {
+      "company": "Tailscale",
+      "elim_reason": "non-dev role (title contains 'account executive')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "himalayas",
+      "title": "Commercial New Business Account Executive (EMEA)",
+      "url": "https://himalayas.app/companies/tailscale/jobs/commercial-new-business-account-executive-emea?utm_source=api"
     },
     "himalayas_572bd5c0cc622986ac5c00309f50225d": {
       "company": "BRQ",
@@ -4202,18 +3833,6 @@
       "title": "Cybersecurity Expert",
       "url": "https://himalayas.app/companies/prointegrate/jobs"
     },
-    "himalayas_6105fa0751f7ececd28767c6ae27cf62": {
-      "company": "Aquila Software Group",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_6105fa0751f7ececd28767c6ae27cf62",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Client Support Analyst, EPIC Loan Systems",
-      "url": "https://himalayas.app/companies/aquila-software-group/jobs/client-support-analyst-epic-loan-systems-9476792411?utm_source=api"
-    },
     "himalayas_621c1bd1c004": {
       "company": "Affirm",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -4279,18 +3898,6 @@
       "title": "REMOTE Sales Manager 2-CSO (3-month contract)",
       "url": "https://himalayas.app/companies/marriott-international/jobs/remote-sales-manager-2-cso-3-month-contract?utm_source=api"
     },
-    "himalayas_69be2ce86eb081ddaaea84c2a5cd2d8d": {
-      "company": "Lifelancer",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_69be2ce86eb081ddaaea84c2a5cd2d8d",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "IGS Calibration Engineer",
-      "url": "https://himalayas.app/companies/lifelancer/jobs/igs-calibration-engineer?utm_source=api"
-    },
     "himalayas_6d5d5ff9d296": {
       "company": "Oneida Technical Solutions",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -4325,18 +3932,6 @@
       "status": "eliminated",
       "title": "Private Tutor Wanted (All Subjects) | Flexible Schedule | \u20ac15-\u20ac35/hr",
       "url": "https://himalayas.app/companies/nachhilfeunterricht/jobs/private-tutor-wanted-all-subjects-flexible-schedule-15-35-hr-2186373440?utm_source=api"
-    },
-    "himalayas_7193384f1df24f2cad2bf8f13bfec106": {
-      "company": "mercor",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_7193384f1df24f2cad2bf8f13bfec106",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "AMO Physicist - Research Specialist",
-      "url": "https://himalayas.app/companies/mercor/jobs/amo-physicist-research-specialist-2479029077?utm_source=api"
     },
     "himalayas_740367135f47729b272d2b7931efad63": {
       "company": "U9",
@@ -4468,30 +4063,6 @@
       "title": "Analista de Projetos PMO SR",
       "url": "https://himalayas.app/companies/grupo-sysmap/jobs/analista-de-projetos-pmo-sr?utm_source=api"
     },
-    "himalayas_8403084c32e85e0493aeefe3929e1eff": {
-      "company": "Deepwatch",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_8403084c32e85e0493aeefe3929e1eff",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Sales Development Representative",
-      "url": "https://himalayas.app/companies/deepwatch/jobs/sales-development-representative?utm_source=api"
-    },
-    "himalayas_845673c9f0da9a09d13a4507d501b108": {
-      "company": "IntelliSense.io",
-      "eliminated": true,
-      "elimination_reason": "seniority_by_title",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_845673c9f0da9a09d13a4507d501b108",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Technology Team Lead",
-      "url": "https://himalayas.app/companies/intellisense-io/jobs/technology-team-lead?utm_source=api"
-    },
     "himalayas_865b637878c12d12c62d239f2299406e": {
       "company": "Stefanini",
       "elim_reasons": [
@@ -4544,18 +4115,6 @@
       "title": "Generative AI Associate Korean Speaking - Flexible Hours",
       "url": "https://himalayas.app/companies/innodata/jobs/generative-ai-associate-korean-speaking-flexible-hours-2571898280?utm_source=api"
     },
-    "himalayas_8bbd41ce3e4eec47b4db52efda9ddbb5": {
-      "company": "H&R Block",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_8bbd41ce3e4eec47b4db52efda9ddbb5",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Seasonal, People Resource Center Representative",
-      "url": "https://himalayas.app/companies/h-r-block/jobs/seasonal-people-resource-center-representative?utm_source=api"
-    },
     "himalayas_8c3057923eb3": {
       "company": "Nymbus",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -4568,6 +4127,24 @@
       "status": "eliminated",
       "title": "AI Product Architect",
       "url": "https://himalayas.app/companies/nymbus/jobs"
+    },
+    "himalayas_8f5be6d07f32b4c2aeb5502a6d2a255c": {
+      "company": "Twilio",
+      "elim_reason": "seniority (title=senior, srs=['senior', 'manager'])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "himalayas",
+      "title": "Senior Financial Manager, Partnerships",
+      "url": "https://himalayas.app/companies/twilio/jobs/senior-financial-manager-partnerships?utm_source=api"
+    },
+    "himalayas_926cd6d30cd4b98e607fe315b6286221": {
+      "company": "GitLab",
+      "elim_reason": "seniority (title=staff, srs=['senior'])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "himalayas",
+      "title": "Staff Product Manager, Secrets Manager",
+      "url": "https://himalayas.app/companies/gitlab-com/jobs/staff-product-manager-secrets-manager?utm_source=api"
     },
     "himalayas_92d428223904f51edae85ecefb663d1e": {
       "company": "United-Biosource-Corporation",
@@ -4606,18 +4183,6 @@
       "title": "Senior Portal Developer",
       "url": "https://himalayas.app/companies/sylogist/jobs"
     },
-    "himalayas_969e9ecf0b7214d4554a2bd6b7716ab2": {
-      "company": "HarbisonWalker International",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_969e9ecf0b7214d4554a2bd6b7716ab2",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Key Account Manager Foundry GMSA (m/w/d)",
-      "url": "https://himalayas.app/companies/harbisonwalker-international/jobs/key-account-manager-foundry-gmsa-m-w-d?utm_source=api"
-    },
     "himalayas_991e0749c61d66afbd4eccd873c7d628": {
       "company": "Catholic Relief Services",
       "eliminated": true,
@@ -4644,18 +4209,6 @@
       "title": "(Senior) Enterprise Risk Manager (m/f/d)",
       "url": "https://himalayas.app/companies/global/jobs/senior-enterprise-risk-manager-m-f-d?utm_source=api"
     },
-    "himalayas_9f1cd7e01e4f8dab658cbcb59e0110d9": {
-      "company": "The Ohio State University",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_9f1cd7e01e4f8dab658cbcb59e0110d9",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Clinical Research Coordinator - Clinical Trials Processing Lab",
-      "url": "https://himalayas.app/companies/the-ohio-state-university/jobs/clinical-research-coordinator-clinical-trials-processing-lab?utm_source=api"
-    },
     "himalayas_aaed9e386226e36d0370252e638c0cb8": {
       "company": "",
       "eliminated": true,
@@ -4677,6 +4230,24 @@
       "status": "eliminated",
       "title": "HPC Network Engineer",
       "url": "https://himalayas.app/companies/mirantis/jobs/hpc-network-engineer-9294068864?utm_source=api"
+    },
+    "himalayas_b021ce6a8cb7f2fbfc21b64e82583597": {
+      "company": "Wellhub",
+      "elim_reason": "seniority (title=sr., srs=['director'])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "himalayas",
+      "title": "Sr. Director of Global Tax Reporting & Compliance",
+      "url": "https://himalayas.app/companies/wellhub/jobs/sr-director-of-global-tax-reporting-compliance?utm_source=api"
+    },
+    "himalayas_b4aeaab0166b9b2aad62c56bb89d3f09": {
+      "company": "GitLab",
+      "elim_reason": "seniority (title=staff, srs=['senior'])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "himalayas",
+      "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+      "url": "https://himalayas.app/companies/gitlab-com/jobs/staff-software-engineer-go-security-platform-secrets-manager?utm_source=api"
     },
     "himalayas_b7acdc3019c0ac95f94a80bad2ff77cb": {
       "company": "uMed",
@@ -4703,18 +4274,6 @@
       "status": "eliminated",
       "title": "Backend C#/.NET Developer",
       "url": "https://himalayas.app/companies/prointegrate/jobs"
-    },
-    "himalayas_be04e99be577331563b7f1458d874f51": {
-      "company": "Steer",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_be04e99be577331563b7f1458d874f51",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Account Executive, Multi-location",
-      "url": "https://himalayas.app/companies/steercrm/jobs/account-executive-multi-location?utm_source=api"
     },
     "himalayas_c150bc39aa9acfd2b6a8ba6ac618d2e9": {
       "company": "GX2 Tecnologia",
@@ -4826,6 +4385,15 @@
       "title": "AI Performance Evaluator, Film, Theatre & Animation | German Language Expertise",
       "url": "https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-german-language-expertise?utm_source=api"
     },
+    "himalayas_d20942156a479e9256d246c14866b84b": {
+      "company": "Hercules",
+      "elim_reason": "seniority (title=staff, srs=['senior', 'manager'])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "himalayas",
+      "title": "Staff Technical Product Manager, Evals",
+      "url": "https://himalayas.app/companies/hercules/jobs/staff-technical-product-manager-evals-1194076407?utm_source=api"
+    },
     "himalayas_d580499a4979": {
       "company": "GitLab",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -4864,18 +4432,6 @@
       "status": "eliminated",
       "title": "Full Stack Engineer (.NET + Front-End)",
       "url": "https://himalayas.app/companies/netspeek/jobs"
-    },
-    "himalayas_da1f4c19df41fd91216fc106028419f9": {
-      "company": "mercor",
-      "eliminated": true,
-      "elimination_reason": "not_a_dev_role",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_da1f4c19df41fd91216fc106028419f9",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "AI Safety Specialist - Fully Remote | Upto $62/hr",
-      "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-62-hr-604214234?utm_source=api"
     },
     "himalayas_dd0a40d1797dde010100aa8559a8e50e": {
       "company": "",
@@ -5136,18 +4692,6 @@
       "site_name": "Himalayas",
       "title": "Software Engineer Mobile (React Native)",
       "url": "https://himalayas.app/companies/softdesign/jobs/software-engineer-mobile-react-native?utm_source=api"
-    },
-    "himalayas_f5b030587549a44ee636a78830ce2958": {
-      "company": "Arkscale Ventures",
-      "eliminated": true,
-      "elimination_reason": "seniority_by_title",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "himalayas_f5b030587549a44ee636a78830ce2958",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "himalayas",
-      "title": "Remote B2B Lead Generation Specialist (Cold Email)",
-      "url": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-lead-generation-specialist-cold-email?utm_source=api"
     },
     "himalayas_f89775502fd08e0b21960352b28e622d": {
       "company": "",
@@ -5956,17 +5500,6 @@
       "status": "eliminated",
       "title": "Senior Backend Engineer",
       "url": "https://himalayas.app/companies/gitlab-com/jobs/senior-backend-engineer-6296204129?utm_source=api"
-    },
-    "himalayas_https://himalayas.app/companies/gitlab-com/jobs/senior-manager-enterprise-application-development-engineering": {
-      "company": "GitLab",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "himalayas_https://himalayas.app/companies/gitlab-com/jobs/senior-manager-enterprise-application-development-engineering",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "himalayas",
-      "title": "Senior Manager, Enterprise Application Development Engineering",
-      "url": "https://himalayas.app/companies/gitlab-com/jobs/senior-manager-enterprise-application-development-engineering?utm_source=api"
     },
     "himalayas_https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-321790272": {
       "company": "Global App Testing",
@@ -9127,6 +8660,96 @@
       "title": "Senior Software Engineer, Internal Tools & AI Automation",
       "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation"
     },
+    "jobicy_1ea7f6e92959d52ace4862562e4f49fe": {
+      "company": "Side",
+      "elim_reason": "non-dev role (title contains 'account manager')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "jobicy",
+      "title": "Account Manager \u2013 Speech &amp; AI Technologies",
+      "url": "https://jobicy.com/jobs/145803-account-manager-speech-ai-technologies"
+    },
+    "jobicy_1f67dce82fae6c49001f6ba778ab6297": {
+      "company": "GitLab",
+      "elim_reason": "non-dev role (title contains 'business development')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "jobicy",
+      "title": "Business Development Representative, Japan",
+      "url": "https://jobicy.com/jobs/169735-business-development-representative-japan-2"
+    },
+    "jobicy_303902aa6d73f0dbfd125b2f651be01c": {
+      "company": "Supabase",
+      "elim_reason": "seniority (title=staff, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "jobicy",
+      "title": "Member of Technical Staff",
+      "url": "https://jobicy.com/jobs/157594-member-of-technical-staff-2"
+    },
+    "jobicy_4116425143d7c173631f81acdbb3aa97": {
+      "company": "Chainguard",
+      "elim_reason": "non-dev role (title contains 'business development')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "jobicy",
+      "title": "Enterprise Business Development Representative \u2013 Canada",
+      "url": "https://jobicy.com/jobs/169993-enterprise-business-development-representative-canada"
+    },
+    "jobicy_61d043fc613954f8b5465554d79a3383": {
+      "company": "GitLab",
+      "elim_reason": "non-dev role (title contains 'business development')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "jobicy",
+      "title": "Business Development Representative, Australia",
+      "url": "https://jobicy.com/jobs/164232-business-development-representative-australia"
+    },
+    "jobicy_6c9e467dcc85bac07de5a8df8953451a": {
+      "company": "Temporal Technologies",
+      "elim_reason": "non-dev role (title contains 'partnership')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "jobicy",
+      "title": "ASEAN Partnerships Manager",
+      "url": "https://jobicy.com/jobs/164516-asean-partnerships-manager"
+    },
+    "jobicy_a47b7224210b6b5c422dbb4f3708003e": {
+      "company": "Ginkgo Bioworks, Inc.",
+      "elim_reason": "seniority (title=director, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "jobicy",
+      "title": "Director, Government Partnership Development",
+      "url": "https://jobicy.com/jobs/151217-director-government-partnership-development"
+    },
+    "jobicy_b166b015994d87c35af0d749d25577c3": {
+      "company": "GitLab",
+      "elim_reason": "non-dev role (title contains 'business development')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "jobicy",
+      "title": "Business Development Representative",
+      "url": "https://jobicy.com/jobs/151818-business-development-representative-10"
+    },
+    "jobicy_c1fb6c78da52225038b7cd11643bff29": {
+      "company": "Chainguard",
+      "elim_reason": "non-dev role (title contains 'business development')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "jobicy",
+      "title": "Business Development Representative \u2013 UK",
+      "url": "https://jobicy.com/jobs/159523-business-development-representative-uk"
+    },
+    "jobicy_ec1104616e3e96bee6e885528a6f4c0a": {
+      "company": "Nebius",
+      "elim_reason": "seniority (title=architect, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "jobicy",
+      "title": "Partner Solutions Architect",
+      "url": "https://jobicy.com/jobs/164719-partner-solutions-architect-3"
+    },
     "justremote_29380": {
       "company": "Twilio",
       "eliminated": true,
@@ -9174,26 +8797,6 @@
       "title": "Director of Security Engineering",
       "url": "https://justremote.co/remote-devops-sysadmin-jobs/director-of-security-engineering-everly-health"
     },
-    "landingjobs_02d0973438bb2778d57f204c13f779d9": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_02d0973438bb2778d57f204c13f779d9",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Flutter Jobs in Lisbon",
-      "url": "https://landing.jobs/jobs/in/lisbon/for/flutter"
-    },
-    "landingjobs_07436d5331363122d77c14c9c43bc16f": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_07436d5331363122d77c14c9c43bc16f",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Flutter Contractor Jobs",
-      "url": "https://landing.jobs/jobs/for/flutter/contractor"
-    },
     "landingjobs_2b8e45e63641": {
       "company": "Damia",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -9220,16 +8823,6 @@
       "title": "Senior Database Analyst",
       "url": "https://landing.jobs/at/we-are-meta/senior-database-analyst"
     },
-    "landingjobs_2e044758a71b6397307a36cb174bed41": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_2e044758a71b6397307a36cb174bed41",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Remote Android Jobs",
-      "url": "https://landing.jobs/jobs/for/android/remote"
-    },
     "landingjobs_33fc1681abf0": {
       "company": "We are META",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -9243,15 +8836,14 @@
       "title": "Senior Java Backend Developer with WCS",
       "url": "https://landing.jobs/at/we-are-meta/senior-java-backend-developer-with-wcs"
     },
-    "landingjobs_3ec342f252326586da37e65492ec329a": {
+    "landingjobs_3a242fc52fe77f22284a713d708874fe": {
+      "company": "We are META",
+      "elim_reason": "seniority (title=senior, srs=[])",
       "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_3ec342f252326586da37e65492ec329a",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
       "site_id": "landingjobs",
-      "title": "Kotlin Contractor Jobs",
-      "url": "https://landing.jobs/jobs/for/kotlin/contractor"
+      "title": "Senior AI Engineer - Fullstack",
+      "url": "https://landing.jobs/at/we-are-meta/senior-ai-engineer-fullstack-a39d6fb1-e1d2-4c27-8a9e-1268ca1974a5"
     },
     "landingjobs_53174c17d3a0": {
       "company": "We are META",
@@ -9266,26 +8858,6 @@
       "title": "Enterprise Architect",
       "url": "https://landing.jobs/at/we-are-meta/enterprise-architect-in-lisbon"
     },
-    "landingjobs_6926d8cfc6142287ffd91aed3d2930cf": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_6926d8cfc6142287ffd91aed3d2930cf",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Kotlin Jobs in Lisbon",
-      "url": "https://landing.jobs/jobs/in/lisbon/for/kotlin"
-    },
-    "landingjobs_6d7f5aff31e8fe9d5bcc1d34afd55f22": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_6d7f5aff31e8fe9d5bcc1d34afd55f22",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Remote iOS Jobs",
-      "url": "https://landing.jobs/jobs/for/ios/remote"
-    },
     "landingjobs_8492ebdd05bb": {
       "company": "Wellhub",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -9298,26 +8870,6 @@
       "status": "eliminated",
       "title": "Staff Platform Engineer | Observability",
       "url": "https://landing.jobs/at/wellhub/staff-platform-engineer-observability"
-    },
-    "landingjobs_8a523280453af81132b7e995b265eb3b": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_8a523280453af81132b7e995b265eb3b",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "React Native Contractor Jobs",
-      "url": "https://landing.jobs/jobs/for/react-native/contractor"
-    },
-    "landingjobs_8ce2c280e4c1ce1c660a657d657a40e4": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_8ce2c280e4c1ce1c660a657d657a40e4",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "iOS Contractor Jobs",
-      "url": "https://landing.jobs/jobs/for/ios/contractor"
     },
     "landingjobs_8ee8e7e996554737430ff8365b86aed1": {
       "company": "freiheit.com technologies",
@@ -9334,16 +8886,6 @@
       "title": "Software Engineer",
       "url": "https://landing.jobs/at/freiheit/software-engineer-in-lisbon-2026"
     },
-    "landingjobs_8ef01d84b9aa373dac234198770c9c6e": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_8ef01d84b9aa373dac234198770c9c6e",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Junior Contractor Jobs",
-      "url": "https://landing.jobs/jobs/for/junior/contractor"
-    },
     "landingjobs_902bf41d1681": {
       "company": "OralPro LLC",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -9357,36 +8899,6 @@
       "title": "SQL Bridge Engineer",
       "url": "https://landing.jobs/at/oralpro-llc/sql-bridge-engineer"
     },
-    "landingjobs_92a880bb1ddcec9ab4db2e969a79834a": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_92a880bb1ddcec9ab4db2e969a79834a",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Remote Swift Jobs",
-      "url": "https://landing.jobs/jobs/for/swift/remote"
-    },
-    "landingjobs_96d4fe9abc3cefa46c369b29c6343c15": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_96d4fe9abc3cefa46c369b29c6343c15",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Android Contractor Jobs",
-      "url": "https://landing.jobs/jobs/for/android/contractor"
-    },
-    "landingjobs_a0de25d76b6e7fe03a0d69d6de3121a7": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_a0de25d76b6e7fe03a0d69d6de3121a7",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "React Native Jobs in Lisbon",
-      "url": "https://landing.jobs/jobs/in/lisbon/for/react-native"
-    },
     "landingjobs_a44b879c6616": {
       "company": "Codeminders",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -9399,26 +8911,6 @@
       "status": "eliminated",
       "title": "Senior Full-Stack Software Engineer",
       "url": "https://landing.jobs/at/codeminders/senior-full-stack-software-engineer-2e6085be-5cd8-4c97-9887-e9882915f2f5"
-    },
-    "landingjobs_a7d13652ea22f6c40f4f4e5f7c743001": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_a7d13652ea22f6c40f4f4e5f7c743001",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Remote Kotlin Jobs",
-      "url": "https://landing.jobs/jobs/for/kotlin/remote"
-    },
-    "landingjobs_ada5f6528f9940190da3c8eee3557462": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_ada5f6528f9940190da3c8eee3557462",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Swift Contractor Jobs",
-      "url": "https://landing.jobs/jobs/for/swift/contractor"
     },
     "landingjobs_atinscaleios-developer-in-lisbon-2026": {
       "company": "INSCALE",
@@ -9480,56 +8972,6 @@
       "title": "Lead Platform Engineer (AWS)",
       "url": "https://landing.jobs/at/wyden/lead-platform-engineer-aws"
     },
-    "landingjobs_b8276da1e5322a9383b07fd65eb3e338": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_b8276da1e5322a9383b07fd65eb3e338",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Junior Developer Contractor Jobs",
-      "url": "https://landing.jobs/jobs/for/junior-developer/contractor"
-    },
-    "landingjobs_bece14b6e0409f80fa9a3cadbdc31f47": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_bece14b6e0409f80fa9a3cadbdc31f47",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Swift",
-      "url": "https://landing.jobs/jobs/for/swift"
-    },
-    "landingjobs_c237e606a82a976c6294100ab829a33e": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_c237e606a82a976c6294100ab829a33e",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "SwiftUI",
-      "url": "https://landing.jobs/jobs/for/swiftui"
-    },
-    "landingjobs_c3c9b1a836db00687178c182c1a2a2ac": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_c3c9b1a836db00687178c182c1a2a2ac",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Sign up to subscribe to this search",
-      "url": "https://landing.jobs/jobs/sign_up?query=junior+developer"
-    },
-    "landingjobs_c7215b3f9fa6de884b1de049084e5eef": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_c7215b3f9fa6de884b1de049084e5eef",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Remote Junior Jobs",
-      "url": "https://landing.jobs/jobs/for/junior/remote"
-    },
     "landingjobs_c8d2177b9c47": {
       "company": "We are META",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -9542,86 +8984,6 @@
       "status": "eliminated",
       "title": ".NET Architect (w/ AI)",
       "url": "https://landing.jobs/at/we-are-meta/net-architect-w-ai"
-    },
-    "landingjobs_cad738a2f2cfda2cd8722256b4186b6e": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_cad738a2f2cfda2cd8722256b4186b6e",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Junior Jobs in Lisbon",
-      "url": "https://landing.jobs/jobs/in/lisbon/for/junior"
-    },
-    "landingjobs_cd8046a4be3769d31ee0adf1b7877d3c": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_cd8046a4be3769d31ee0adf1b7877d3c",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Android Jobs in Lisbon",
-      "url": "https://landing.jobs/jobs/in/lisbon/for/android"
-    },
-    "landingjobs_e72d9a27a88f5c92fb4d7f48deaf50de": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_e72d9a27a88f5c92fb4d7f48deaf50de",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Remote Junior Developer Jobs",
-      "url": "https://landing.jobs/jobs/for/junior-developer/remote"
-    },
-    "landingjobs_e7c3b68fbc768080e7f8c77e8e130978": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_e7c3b68fbc768080e7f8c77e8e130978",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Junior Developer Jobs in Lisbon",
-      "url": "https://landing.jobs/jobs/in/lisbon/for/junior-developer"
-    },
-    "landingjobs_ea03368ae48a3037178a77ed9d28c707": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_ea03368ae48a3037178a77ed9d28c707",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "iOS Jobs in Lisbon",
-      "url": "https://landing.jobs/jobs/in/lisbon/for/ios"
-    },
-    "landingjobs_eda3b0a8d00fc64d828fe1cbbcb20cb0": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_eda3b0a8d00fc64d828fe1cbbcb20cb0",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Remote Flutter Jobs",
-      "url": "https://landing.jobs/jobs/for/flutter/remote"
-    },
-    "landingjobs_f82faa2ecc58c3f9bf72445eab885996": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_f82faa2ecc58c3f9bf72445eab885996",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Remote React Native Jobs",
-      "url": "https://landing.jobs/jobs/for/react-native/remote"
-    },
-    "landingjobs_fb6891aff032d62c44a970c91afed098": {
-      "eliminated": true,
-      "elimination_reason": "junk:category_page",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "landingjobs_fb6891aff032d62c44a970c91afed098",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "landingjobs",
-      "title": "Swift Jobs in Lisbon",
-      "url": "https://landing.jobs/jobs/in/lisbon/for/swift"
     },
     "remoteok_0b42372eca6e4a5b3aff985c420c00a7": {
       "company": "Red Hat",
@@ -9637,95 +8999,6 @@
       "site_name": "RemoteOK",
       "title": "OpenShift Sales Specialist",
       "url": "https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103"
-    },
-    "remoteok_1137527": {
-      "company": "Wrapbook",
-      "eliminated": true,
-      "elimination_reason": "seniority_by_title",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "remoteok_1137527",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "score": null,
-      "site_id": "remoteok",
-      "title": "Senior Software Engineer II Applied AI",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ii-applied-ai-wrapbook-1137527"
-    },
-    "remoteok_1137540": {
-      "company": "Yuno",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Manager",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "remoteok_1137540",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "remoteok",
-      "title": "Technical Account Manager",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-yuno-1137540"
-    },
-    "remoteok_1137542": {
-      "company": "Curtins",
-      "eliminated": true,
-      "elimination_reason": "not a software development role (civil engineering/transport planning consultancy)",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "remoteok_1137542",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "remoteok",
-      "title": "Graduate Transport Planner",
-      "url": "https://remoteOK.com/remote-jobs/remote-graduate-transport-planner-curtins-1137542"
-    },
-    "remoteok_1137544": {
-      "company": "Rain",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Senior",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "remoteok_1137544",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "remoteok",
-      "title": "Senior Backend Engineer",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-rain-1137544"
-    },
-    "remoteok_1137802": {
-      "company": "Maya HTT",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Manager",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "remoteok_1137802",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "remoteok",
-      "title": "Business Development Manager",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-development-manager-maya-htt-1137802"
-    },
-    "remoteok_1137803": {
-      "company": "Stedi",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: non-dev title: Counsel",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "remoteok_1137803",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "remoteok",
-      "title": "Legal Engineering Counsel",
-      "url": "https://remoteOK.com/remote-jobs/remote-legal-engineering-counsel-stedi-1137803"
-    },
-    "remoteok_1137805": {
-      "company": "Treatwell",
-      "eliminated": true,
-      "elimination_reason": "seniority_filter: tag 'senior' in RemoteOK tags; description indicates senior-level ownership",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "remoteok_1137805",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "remoteok",
-      "title": "SEO Full Stack Engineer",
-      "url": "https://remoteOK.com/remote-jobs/remote-seo-full-stack-engineer-treatwell-1137805"
-    },
-    "remoteok_1137806": {
-      "company": "Syner-G",
-      "eliminated": true,
-      "elimination_reason": "pre-filter: title contains senior/lead/director/etc: Manager",
-      "first_seen": "2026-11-20T00:20:05.465324+00:00",
-      "id": "remoteok_1137806",
-      "last_seen": "2026-11-20T00:20:05.465324+00:00",
-      "site_id": "remoteok",
-      "title": "Project Manager",
-      "url": "https://remoteOK.com/remote-jobs/remote-project-manager-syner-g-1137806"
     },
     "remoteok_1137809": {
       "company": "Tebra",
@@ -12714,6 +11987,15 @@
       "title": "Senior Manager of NBX Decisioning Strategy",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124"
     },
+    "remoteok_1139125": {
+      "company": "Duolingo",
+      "elim_reason": "non-dev role (title contains 'marketing manager')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Creator & Social Marketing Manager",
+      "url": "https://remoteOK.com/remote-jobs/remote-creator-social-marketing-manager-duolingo-1139125"
+    },
     "remoteok_1139128": {
       "company": "GitLab",
       "date_seen": "2026-12-20T00:11:24.893948+00:00",
@@ -12739,6 +12021,33 @@
       "status": "eliminated",
       "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129"
+    },
+    "remoteok_1139138": {
+      "company": "ClickHouse",
+      "elim_reason": "seniority (title=architect, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Solutions Architect - Sweden",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138"
+    },
+    "remoteok_1139144": {
+      "company": "ClickHouse",
+      "elim_reason": "seniority (title=architect, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Commercial Solutions Architect - United Kingdom",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144"
+    },
+    "remoteok_1139156": {
+      "company": "ClickHouse",
+      "elim_reason": "seniority (title=architect, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Solutions Architect - United Kingdom",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156"
     },
     "remoteok_1139157": {
       "company": "Tilt",
@@ -12856,6 +12165,186 @@
       "status": "eliminated",
       "title": "Advanced Support Lead",
       "url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244"
+    },
+    "remoteok_1139247": {
+      "company": "VergeSense",
+      "elim_reason": "non-dev role (title contains 'project coordinator')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Project Coordinator",
+      "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247"
+    },
+    "remoteok_1139253": {
+      "company": "Algolia",
+      "elim_reason": "seniority (title=senior, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "AMER: Senior Analyst Relations Manager",
+      "url": "https://remoteOK.com/remote-jobs/remote-amer-senior-analyst-relations-manager-algolia-1139253"
+    },
+    "remoteok_1139256": {
+      "company": "ClickHouse",
+      "elim_reason": "non-dev role (title contains 'account executive')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Enterprise Account Executive - Netherlands",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-netherlands-clickhouse-1139256"
+    },
+    "remoteok_1139257": {
+      "company": "ClickHouse",
+      "elim_reason": "non-dev role (title contains 'account executive')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Strategic Account Executive - United Kingdom",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-united-kingdom-clickhouse-1139257"
+    },
+    "remoteok_1139258": {
+      "company": "ClickHouse",
+      "elim_reason": "non-dev role (title contains 'account executive')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Enterprise Account Executive - United Kingdom",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-united-kingdom-clickhouse-1139258"
+    },
+    "remoteok_1139269": {
+      "company": "Thomson Reuters",
+      "elim_reason": "non-dev role (title contains 'editor')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "AI Solutions Specialist Editor",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269"
+    },
+    "remoteok_1139283": {
+      "company": "Unisys",
+      "elim_reason": "non-dev role (title contains 'organisation development')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "People & Organisation Development (POD)  Lead",
+      "url": "https://remoteOK.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283"
+    },
+    "remoteok_1139291": {
+      "company": "NVIDIA",
+      "elim_reason": "seniority (title=senior, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Senior Retail and CPG Account Manager",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291"
+    },
+    "remoteok_1139295": {
+      "company": "GitLab",
+      "elim_reason": "seniority (title=senior, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Senior Engineering Manager, GitLab Delivery",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295"
+    },
+    "remoteok_1139297": {
+      "company": "Feedzai",
+      "elim_reason": "non-dev role (title contains 'engineering manager')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Engineering Manager - Performance & Reliability",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297"
+    },
+    "remoteok_1139298": {
+      "company": "Reddit",
+      "elim_reason": "remote (US-only per job description)",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Backend Engineer III, User Safety",
+      "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298"
+    },
+    "remoteok_1139300": {
+      "company": "EVERSANA",
+      "elim_reason": "seniority (title=director, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Director, Strategic Planning",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-strategic-planning-eversana-1139300"
+    },
+    "remoteok_1139305": {
+      "company": "NVIDIA",
+      "elim_reason": "seniority (title=senior, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Senior Technical Project Manager, Datacenter",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-project-manager-datacenter-nvidia-1139305"
+    },
+    "remoteok_1139310": {
+      "company": "Thomson Reuters",
+      "elim_reason": "seniority (title=senior, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Senior Specialist Legal Editor, \u00c2\u00a0Capital Markets & Corporate Governance (Startups)",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-capital-markets-corporate-governance-startups-thomson-reuters-1139310"
+    },
+    "remoteok_1139319": {
+      "company": "CDW",
+      "elim_reason": "seniority (title=sr., srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Sr. Manager, Transformation",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-transformation-cdw-1139319"
+    },
+    "remoteok_1139336": {
+      "company": "Guidewire",
+      "elim_reason": "seniority (title=staff, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Staff Engineer / Tech Lead- HazardHub",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336"
+    },
+    "remoteok_1139337": {
+      "company": "BrowserStack",
+      "elim_reason": "non-dev role (title contains 'engineering manager')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Customer Engineering Manager",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337"
+    },
+    "remoteok_1139338": {
+      "company": "BrowserStack",
+      "elim_reason": "non-dev role (title contains 'recruiter')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Recruiter",
+      "url": "https://remoteOK.com/remote-jobs/remote-recruiter-browserstack-1139338"
+    },
+    "remoteok_1139341": {
+      "company": "Buildertrend",
+      "elim_reason": "seniority (title=senior, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Senior Product Manager - Financials",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341"
+    },
+    "remoteok_1139342": {
+      "company": "RevX",
+      "elim_reason": "seniority (title=senior, srs=[])",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remoteok",
+      "title": "Senior Account Manager",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-revx-1139342"
     },
     "remoteok_1ad2e2799db17f8da0ba67cbc610e6e5": {
       "company": "GitLab",
@@ -13148,6 +12637,15 @@
       "title": "Remote Office Assistant",
       "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
     },
+    "remotive_1749306": {
+      "company": "Coalition Technologies ",
+      "elim_reason": "non-dev role (title contains 'copywriter')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remotive",
+      "title": "Freelance Copywriter",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306"
+    },
     "remotive_2069746": {
       "company": "Mitre Media",
       "eliminated": true,
@@ -13233,6 +12731,15 @@
       "title": "WordPress Theme & Plugin Developer",
       "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
     },
+    "remotive_2091212": {
+      "company": "Creative Force ",
+      "elim_reason": "non-dev role (title contains 'produktspezialist')",
+      "eliminated": true,
+      "first_seen": "2026-12-22T00:13:32.290610+00:00",
+      "site_id": "remotive",
+      "title": "Produktspezialist:in (German-speaking)",
+      "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212"
+    },
     "remotive_c74ce769d5a086bb1809f6310b935809": {
       "company": "YNAB",
       "elim_reasons": [
@@ -13247,93 +12754,83 @@
       "site_name": "Remotive",
       "title": "Relentlessly Curious Payments Operations Specialist",
       "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220"
-    },
-    "welcometothejungle_221e7bd03873cc2e0947fccebc686ab3": {
-      "eliminated": true,
-      "elimination_reason": "junk:self_promo",
-      "first_seen": "2026-11-19T00:38:52.007201+00:00",
-      "id": "welcometothejungle_221e7bd03873cc2e0947fccebc686ab3",
-      "last_seen": "2026-11-19T00:38:52.007201+00:00",
-      "site_id": "welcometothejungle",
-      "title": "We're hiring",
-      "url": "https://www.welcometothejungle.com/en/companies/wttj"
     }
   },
-  "last_updated": "2026-12-21T00:13:27.265957+00:00",
+  "last_updated": "2026-12-22T00:13:32.290610+00:00",
   "site_errors": {
     "arcdev": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-21T00:13:27.265957+00:00"
+      "last_success": "2026-12-22T00:13:32.290610+00:00"
     },
     "glassdoor": {
-      "consecutive_failures": 17,
-      "last_error": "2026-12-21: proxy returned 403",
+      "consecutive_failures": 18,
+      "last_error": "2026-12-22: proxy returned 403",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     },
     "himalayas": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-21T00:13:27.265957+00:00"
+      "last_success": "2026-12-22T00:13:32.290610+00:00"
     },
     "indeed_de": {
-      "consecutive_failures": 44,
-      "last_error": "2026-12-21: proxy returned 403",
+      "consecutive_failures": 45,
+      "last_error": "2026-12-22: proxy returned 403",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_es": {
-      "consecutive_failures": 44,
-      "last_error": "2026-12-21: proxy returned 403",
+      "consecutive_failures": 45,
+      "last_error": "2026-12-22: proxy returned 403",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_fr": {
-      "consecutive_failures": 44,
-      "last_error": "2026-12-21: proxy returned 403",
+      "consecutive_failures": 45,
+      "last_error": "2026-12-22: proxy returned 403",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_it": {
-      "consecutive_failures": 44,
-      "last_error": "2026-12-21: proxy returned 403",
+      "consecutive_failures": 45,
+      "last_error": "2026-12-22: proxy returned 403",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_uk": {
-      "consecutive_failures": 44,
-      "last_error": "2026-12-21: proxy returned 403",
+      "consecutive_failures": 45,
+      "last_error": "2026-12-22: proxy returned 403",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "infojobs_es": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-21T00:13:27.265957+00:00"
+      "last_success": "2026-12-22T00:13:32.290610+00:00"
     },
     "jobicy": {
-      "consecutive_failures": 7,
-      "last_error": "2026-12-21: Akamai challenge HTML (direct)",
-      "last_success": "2026-12-14T00:13:14.109028+00:00"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_success": "2026-12-22T00:13:32.290610+00:00"
     },
     "justremote": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-21T00:13:27.265957+00:00"
+      "last_success": "2026-12-22T00:13:32.290610+00:00"
     },
     "landingjobs": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-21T00:13:27.265957+00:00"
+      "last_success": "2026-12-22T00:13:32.290610+00:00"
     },
     "remoteok": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-21T00:13:27.265957+00:00"
+      "last_success": "2026-12-22T00:13:32.290610+00:00"
     },
     "remotive": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-21T00:13:27.265957+00:00"
+      "last_success": "2026-12-22T00:13:32.290610+00:00"
     },
     "welcometothejungle": {
-      "consecutive_failures": 17,
-      "last_error": "2026-12-21: proxy 202 challenge",
+      "consecutive_failures": 18,
+      "last_error": "2026-12-22: 202 challenge via proxy",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     }
   }

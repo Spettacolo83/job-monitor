@@ -1,14 +1,6 @@
 {
   "_warnings_sent_on": "2026-12-28",
   "daily_stats": {
-    "2026-09-29": {
-      "ambiguous": 0,
-      "eliminated": 6,
-      "high_score": 1,
-      "medium_score": 0,
-      "notified": 1,
-      "total_found": 8
-    },
     "2026-09-30": {
       "ambiguous": 0,
       "below_threshold": 0,
@@ -1578,6 +1570,42 @@
           "score": 64,
           "site": "InfoJobs Espa\u00f1a",
           "title": "Back-end Engineer-Developer (.NET +Azure DevOps +IA) Teletrabajo en Madrid"
+        }
+      ]
+    },
+    "2026-12-29": {
+      "total_found": 24,
+      "notified": 4,
+      "high_score": 3,
+      "medium_score": 1,
+      "eliminated": 20,
+      "below_threshold": 0,
+      "ambiguous": 0,
+      "runs": 1,
+      "last_run": "2026-12-29T00:09:23.512404+00:00",
+      "sites_ok": 4,
+      "sites_failed": 11,
+      "top_jobs": [
+        {
+          "id": "himalayas_b3f627f031c37fde6def68bbd5740741",
+          "title": "Mobile App Developer",
+          "company": "Yestonite LTD",
+          "score": 100,
+          "site": "Himalayas"
+        },
+        {
+          "id": "himalayas_b174eeb490cba5640d4e58a688179938",
+          "title": "Frontend Developer",
+          "company": "Yestonite LTD",
+          "score": 100,
+          "site": "Himalayas"
+        },
+        {
+          "id": "himalayas_e02aa4be0b08f62a478c2ae0e33e7b3f",
+          "title": "Backend Developer",
+          "company": "Yestonite LTD",
+          "score": 100,
+          "site": "Himalayas"
         }
       ]
     }
@@ -15171,83 +15199,415 @@
       "first_seen": "2026-12-28T19:21:40.721547+00:00",
       "status": "eliminated",
       "elimination_reason": "non-dev role"
+    },
+    "remotive_2091165": {
+      "site": "remotive",
+      "site_name": "Remotive",
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-11-29T18:56:57",
+      "eliminated": true,
+      "elim_reason": [
+        "[seniority] Senior indicator: 'architect'"
+      ]
+    },
+    "himalayas_37294d5c1d91265c300e2e97e1e5b6c0": {
+      "site": "himalayas",
+      "site_name": "Himalayas",
+      "title": "Full Stack Software Developer",
+      "company": "Smile Train",
+      "url": "https://himalayas.app/companies/smile-train/jobs/full-stack-software-developer?utm_source=api",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-28T22:56:03+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "[seniority] Senior indicator: 'architect'"
+      ]
+    },
+    "himalayas_b3f627f031c37fde6def68bbd5740741": {
+      "site": "himalayas",
+      "site_name": "Himalayas",
+      "title": "Mobile App Developer",
+      "company": "Yestonite LTD",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer?utm_source=api",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-28T22:55:53+00:00",
+      "notified": true,
+      "score": 100,
+      "notified_at": "2026-12-29T00:09:23.512404+00:00"
+    },
+    "himalayas_b174eeb490cba5640d4e58a688179938": {
+      "site": "himalayas",
+      "site_name": "Himalayas",
+      "title": "Frontend Developer",
+      "company": "Yestonite LTD",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-28T22:55:53+00:00",
+      "notified": true,
+      "score": 100,
+      "notified_at": "2026-12-29T00:09:23.512404+00:00"
+    },
+    "himalayas_e02aa4be0b08f62a478c2ae0e33e7b3f": {
+      "site": "himalayas",
+      "site_name": "Himalayas",
+      "title": "Backend Developer",
+      "company": "Yestonite LTD",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-28T22:55:53+00:00",
+      "notified": true,
+      "score": 100,
+      "notified_at": "2026-12-29T00:09:23.512404+00:00"
+    },
+    "arcdev_1f5f2587d7f853c90843db5639e1336c": {
+      "site": "arcdev",
+      "site_name": "Arc.dev",
+      "title": "Platform Engineer (SRE / Cloud Security) - Perm - Canada",
+      "company": "",
+      "url": "https://arc.dev/remote-jobs/details/platform-engineer-sre-cloud-security-perm-canada-q964462vse",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": null,
+      "eliminated": true,
+      "elim_reason": [
+        "[freelance] Title indicates permanent: 'Platform Engineer (SRE / Cloud Security) - Perm - Canada'"
+      ]
+    },
+    "arcdev_421d11b46a3d74d62cd2fe57d842478c": {
+      "site": "arcdev",
+      "site_name": "Arc.dev",
+      "title": "Platform Engineer (SRE / Cloud Security) - Perm - US-based",
+      "company": "",
+      "url": "https://arc.dev/remote-jobs/details/platform-engineer-sre-cloud-security-perm-us-based-q94ztzplvv",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": null,
+      "eliminated": true,
+      "elim_reason": [
+        "[freelance] Title indicates permanent: 'Platform Engineer (SRE / Cloud Security) - Perm - US-based'"
+      ]
+    },
+    "arcdev_c7c7d14b7268ed740f328e1a738bda65": {
+      "site": "arcdev",
+      "site_name": "Arc.dev",
+      "title": "Platform Engineer (SRE, Cloud Security) - Perm - LATAM",
+      "company": "",
+      "url": "https://arc.dev/remote-jobs/details/platform-engineer-sre-cloud-security-perm-latam-q8wujafc7n",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": null,
+      "eliminated": true,
+      "elim_reason": [
+        "[freelance] Title indicates permanent: 'Platform Engineer (SRE, Cloud Security) - Perm - LATAM'"
+      ]
+    },
+    "arcdev_7bbd7b2c6711feb2dbad3e471f31c5e0": {
+      "site": "arcdev",
+      "site_name": "Arc.dev",
+      "title": "Platform Engineer (SRE, CI/CD & Supply Chain) - Perm - LATAM",
+      "company": "",
+      "url": "https://arc.dev/remote-jobs/details/platform-engineer-sre-ci-cd-supply-chain-perm-latam-q8wmdku5r0",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": null,
+      "eliminated": true,
+      "elim_reason": [
+        "[freelance] Title indicates permanent: 'Platform Engineer (SRE, CI/CD & Supply Chain) - Perm - LATAM'"
+      ]
+    },
+    "arcdev_a7ff89aca578e7fec9f2d5d993e91afc": {
+      "site": "arcdev",
+      "site_name": "Arc.dev",
+      "title": "Full-Stack Developer",
+      "company": "",
+      "url": "https://arc.dev/remote-jobs/details/full-stack-developer-q8uk6khonp",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": null,
+      "notified": true,
+      "score": 62,
+      "notified_at": "2026-12-29T00:09:23.512404+00:00"
+    },
+    "arcdev_a0bcefc2a4e3dcd840aafe82824c73a3": {
+      "site": "arcdev",
+      "site_name": "Arc.dev",
+      "title": "Junior Developer",
+      "company": "",
+      "url": "https://arc.dev/remote-jobs/details/junior-developer-qa8znyfdl4",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-27T18:50:44+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "[freelance] jobType=permanent (Arc.dev metadata)"
+      ]
+    },
+    "remoteok_1139528": {
+      "site": "remoteok",
+      "site_name": "RemoteOK",
+      "title": "CDA II",
+      "company": "Syneos Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-25T14:40:21+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title not a dev role: 'CDA II'"
+      ]
+    },
+    "remoteok_1139523": {
+      "site": "remoteok",
+      "site_name": "RemoteOK",
+      "title": "Senior Product Strategist (Freelance | Mat Leave)",
+      "company": "Current",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-25T01:20:21+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title indicates senior/manager/lead: 'Senior Product Strategist (Freelance | Mat Leave)'"
+      ]
+    },
+    "remoteok_1139512": {
+      "site": "remoteok",
+      "site_name": "RemoteOK",
+      "title": "Director - Sportsbook CRM",
+      "company": "Hard Rock Digital",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-sportsbook-crm-hard-rock-digital-1139512",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-24T13:20:21+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title indicates senior/manager/lead: 'Director - Sportsbook CRM'"
+      ]
+    },
+    "remoteok_1139511": {
+      "site": "remoteok",
+      "site_name": "RemoteOK",
+      "title": "Manager - Conversion Rate Optimization",
+      "company": "Hard Rock Digital",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-conversion-rate-optimization-hard-rock-digital-1139511",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-24T13:00:21+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title indicates senior/manager/lead: 'Manager - Conversion Rate Optimization'"
+      ]
+    },
+    "remoteok_1139502": {
+      "site": "remoteok",
+      "site_name": "RemoteOK",
+      "title": "Sr. Intel Public Relations Specialist (Remote)",
+      "company": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-24T04:40:22+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title indicates senior/manager/lead: 'Sr. Intel Public Relations Specialist (Remote)'"
+      ]
+    },
+    "remoteok_1139499": {
+      "site": "remoteok",
+      "site_name": "RemoteOK",
+      "title": "Outdoor Data Operations Contractor",
+      "company": "AllTrails",
+      "url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-24T03:40:21+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title not a dev role: 'Outdoor Data Operations Contractor'"
+      ]
+    },
+    "remoteok_1139494": {
+      "site": "remoteok",
+      "site_name": "RemoteOK",
+      "title": "Account Executive",
+      "company": "Mixpanel",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-mixpanel-1139494",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-24T02:00:21+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title not a dev role: 'Account Executive'"
+      ]
+    },
+    "remoteok_1139492": {
+      "site": "remoteok",
+      "site_name": "RemoteOK",
+      "title": "Head of Product Marketing",
+      "company": "Lattice",
+      "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-24T01:20:20+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title indicates senior/manager/lead: 'Head of Product Marketing'"
+      ]
+    },
+    "remoteok_1139491": {
+      "site": "remoteok",
+      "site_name": "RemoteOK",
+      "title": "Creative Director",
+      "company": "Lattice",
+      "url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-24T01:00:21+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title indicates senior/manager/lead: 'Creative Director'"
+      ]
+    },
+    "himalayas_7c379b844996bb3d21743ae47d64ef06": {
+      "site": "himalayas",
+      "site_name": "Himalayas",
+      "title": "Account Executive \u2013 SaaS & eCommerce Solutions (LATAM)",
+      "company": "ITMD",
+      "url": "https://himalayas.app/companies/itmd/jobs/account-executive-saas-ecommerce-solutions-latam?utm_source=api",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-28T22:55:56+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title not a dev role: 'Account Executive \u2013 SaaS & eCommerce Solutions (LATAM)'"
+      ]
+    },
+    "himalayas_bfbbbcaf24d54faa2d3333198a9962be": {
+      "site": "himalayas",
+      "site_name": "Himalayas",
+      "title": "UGC Content Creator",
+      "company": "Yestonite LTD",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/ugc-content-creator?utm_source=api",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-28T22:55:54+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title not a dev role: 'UGC Content Creator'"
+      ]
+    },
+    "himalayas_2ad486b5839e6707cddf4160f65714be": {
+      "site": "himalayas",
+      "site_name": "Himalayas",
+      "title": "Social Media Manager",
+      "company": "Yestonite LTD",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/social-media-manager?utm_source=api",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-28T22:55:53+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title indicates senior/manager/lead: 'Social Media Manager'"
+      ]
+    },
+    "himalayas_bb8d5821fcc8c6997528cc549b785ec2": {
+      "site": "himalayas",
+      "site_name": "Himalayas",
+      "title": "Chief Financial Officer (CFO)",
+      "company": "Yestonite LTD",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/chief-financial-officer-cfo?utm_source=api",
+      "first_seen": "2026-12-29T00:09:23.512404+00:00",
+      "last_seen": "2026-12-29T00:09:23.512404+00:00",
+      "date": "2026-12-28T22:55:53+00:00",
+      "eliminated": true,
+      "elim_reason": [
+        "Title indicates senior/manager/lead: 'Chief Financial Officer (CFO)'"
+      ]
     }
   },
-  "last_updated": "2026-12-28T19:21:40.721547+00:00",
+  "last_updated": "2026-12-29T00:09:23.512404+00:00",
   "site_errors": {
     "arcdev": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-28T19:21:40.721547+00:00"
+      "last_success": "2026-12-29T00:09:23.512404+00:00"
     },
     "glassdoor": {
-      "consecutive_failures": 22,
-      "last_error": "2026-12-28: 403 Forbidden",
+      "consecutive_failures": 23,
+      "last_error": "2026-12-29: auto_mode_blocked",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     },
     "himalayas": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-28T19:21:40.721547+00:00"
+      "last_success": "2026-12-29T00:09:23.512404+00:00"
     },
     "indeed_de": {
-      "consecutive_failures": 49,
-      "last_error": "2026-12-28: 403 Forbidden",
+      "consecutive_failures": 50,
+      "last_error": "2026-12-29: auto_mode_blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_es": {
-      "consecutive_failures": 49,
-      "last_error": "2026-12-28: 403 Forbidden",
+      "consecutive_failures": 50,
+      "last_error": "2026-12-29: auto_mode_blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_fr": {
-      "consecutive_failures": 49,
-      "last_error": "2026-12-28: 403 Forbidden",
+      "consecutive_failures": 50,
+      "last_error": "2026-12-29: auto_mode_blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_it": {
-      "consecutive_failures": 49,
-      "last_error": "2026-12-28: 403 Forbidden",
+      "consecutive_failures": 50,
+      "last_error": "2026-12-29: auto_mode_blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "indeed_uk": {
-      "consecutive_failures": 49,
-      "last_error": "2026-12-28: 403 Forbidden",
+      "consecutive_failures": 50,
+      "last_error": "2026-12-29: auto_mode_blocked",
       "last_success": "2026-11-01T00:24:44.118088+00:00"
     },
     "infojobs_es": {
-      "consecutive_failures": 0,
-      "last_error": null,
+      "consecutive_failures": 1,
+      "last_error": "2026-12-29: auto_mode_blocked",
       "last_success": "2026-12-28T19:21:40.721547+00:00"
     },
     "jobicy": {
-      "consecutive_failures": 0,
-      "last_error": null,
+      "consecutive_failures": 1,
+      "last_error": "2026-12-29: 404 from feed (Akamai error page)",
       "last_success": "2026-12-28T19:21:40.721547+00:00"
     },
     "justremote": {
-      "consecutive_failures": 0,
-      "last_error": null,
+      "consecutive_failures": 1,
+      "last_error": "2026-12-29: Empty HTML / client-side JS only",
       "last_success": "2026-12-28T19:21:40.721547+00:00"
     },
     "landingjobs": {
-      "consecutive_failures": 1,
-      "last_error": "2026-12-28: auto_mode_blocked",
+      "consecutive_failures": 2,
+      "last_error": "2026-12-29: auto_mode_blocked",
       "last_success": "2026-12-25T00:16:57.599028+00:00"
     },
     "remoteok": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-28T19:21:40.721547+00:00"
+      "last_success": "2026-12-29T00:09:23.512404+00:00"
     },
     "remotive": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success": "2026-12-28T19:21:40.721547+00:00"
+      "last_success": "2026-12-29T00:09:23.512404+00:00"
     },
     "welcometothejungle": {
-      "consecutive_failures": 22,
-      "last_error": "2026-12-28: Cloudflare 202 challenge",
+      "consecutive_failures": 23,
+      "last_error": "2026-12-29: auto_mode_blocked",
       "last_success": "2026-12-04T00:18:55.484065+00:00"
     }
   }
